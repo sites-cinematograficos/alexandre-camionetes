@@ -45,7 +45,7 @@
   #entregas .mural {
     /* Ancora a colagem ao palco inteiro, sem depender da largura da coluna do grid. */
     position: absolute;
-    inset: 0 4% 0 45%;
+    inset: 12svh 9vw 8svh 45%;
     width: auto;
     height: auto;
     max-width: none;
@@ -75,35 +75,35 @@
 
   /* Uma foto principal com proporção natural e quatro registros de apoio legíveis. */
   #entregas .mural .f17 {
-    inset: 14% auto auto 2%;
+    inset: 4% auto auto 2%;
     width: clamp(250px, 29vw, 400px);
     height: auto;
     aspect-ratio: 571 / 585;
     z-index: 2;
   }
   #entregas .mural .f20 {
-    inset: 14% 25% auto auto;
+    inset: 4% 30% auto auto;
     width: clamp(150px, 14vw, 200px);
     height: auto;
     aspect-ratio: 511 / 587;
     z-index: 4;
   }
   #entregas .mural .f21 {
-    inset: 32% 0 auto auto;
+    inset: 32% 2% auto auto;
     width: clamp(150px, 14vw, 200px);
     height: auto;
     aspect-ratio: 473 / 581;
     z-index: 3;
   }
   #entregas .mural .f22 {
-    inset: auto 13% 6% auto;
+    inset: auto 12% 4% auto;
     width: clamp(150px, 14vw, 200px);
     height: auto;
     aspect-ratio: 473 / 585;
     z-index: 5;
   }
   #entregas .mural .f23 {
-    inset: auto auto 8% 46%;
+    inset: auto auto 5% 45%;
     width: clamp(150px, 14vw, 200px);
     height: auto;
     aspect-ratio: 449 / 557;
