@@ -73,11 +73,42 @@
     filter: saturate(.94);
   }
 
-  #entregas .mural .f17 { inset: 8% auto auto 2%; width: 48%; height: 70%; z-index: 2; }
-  #entregas .mural .f20 { inset: 0 1% auto auto; width: 34%; height: 34%; z-index: 4; }
-  #entregas .mural .f21 { inset: 32% 0 auto auto; width: 34%; height: 35%; z-index: 3; }
-  #entregas .mural .f22 { inset: auto 17% 0 auto; width: 36%; height: 34%; z-index: 5; }
-  #entregas .mural .f23 { inset: auto auto 1% 7%; width: 34%; height: 33%; z-index: 4; }
+  /* Uma foto principal com proporção natural e quatro registros de apoio legíveis. */
+  #entregas .mural .f17 {
+    inset: 14% auto auto 2%;
+    width: clamp(250px, 29vw, 400px);
+    height: auto;
+    aspect-ratio: 571 / 585;
+    z-index: 2;
+  }
+  #entregas .mural .f20 {
+    inset: 14% 25% auto auto;
+    width: clamp(150px, 14vw, 200px);
+    height: auto;
+    aspect-ratio: 511 / 587;
+    z-index: 4;
+  }
+  #entregas .mural .f21 {
+    inset: 32% 0 auto auto;
+    width: clamp(150px, 14vw, 200px);
+    height: auto;
+    aspect-ratio: 473 / 581;
+    z-index: 3;
+  }
+  #entregas .mural .f22 {
+    inset: auto 13% 6% auto;
+    width: clamp(150px, 14vw, 200px);
+    height: auto;
+    aspect-ratio: 473 / 585;
+    z-index: 5;
+  }
+  #entregas .mural .f23 {
+    inset: auto auto 8% 46%;
+    width: clamp(150px, 14vw, 200px);
+    height: auto;
+    aspect-ratio: 449 / 557;
+    z-index: 4;
+  }
 }
 
 @media (min-width: 761px) and (prefers-reduced-motion: reduce) {
