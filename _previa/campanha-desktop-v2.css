@@ -44,7 +44,9 @@
 
   #entregas .mural {
     position: relative;
-    width: 100%;
+    /* O grid reserva uma coluna estreita para o texto; o mural precisa ocupar
+       a área visual livre à direita, em vez de herdar essa largura reduzida. */
+    width: min(48vw, 760px);
     height: min(70vh, 700px);
     max-width: none;
     aspect-ratio: auto;
@@ -72,11 +74,11 @@
     filter: saturate(.94);
   }
 
-  #entregas .mural .f17 { inset: 8% auto auto 2%; width: 47%; height: 70%; z-index: 2; }
-  #entregas .mural .f20 { inset: 0 1% auto auto; width: 28%; height: 34%; z-index: 4; }
-  #entregas .mural .f21 { inset: 32% 0 auto auto; width: 29%; height: 35%; z-index: 3; }
-  #entregas .mural .f22 { inset: auto 17% 0 auto; width: 31%; height: 34%; z-index: 5; }
-  #entregas .mural .f23 { inset: auto auto 1% 7%; width: 29%; height: 33%; z-index: 4; }
+  #entregas .mural .f17 { inset: 8% auto auto 2%; width: 48%; height: 70%; z-index: 2; }
+  #entregas .mural .f20 { inset: 0 1% auto auto; width: 34%; height: 34%; z-index: 4; }
+  #entregas .mural .f21 { inset: 32% 0 auto auto; width: 34%; height: 35%; z-index: 3; }
+  #entregas .mural .f22 { inset: auto 17% 0 auto; width: 36%; height: 34%; z-index: 5; }
+  #entregas .mural .f23 { inset: auto auto 1% 7%; width: 34%; height: 33%; z-index: 4; }
 }
 
 @media (min-width: 761px) and (prefers-reduced-motion: reduce) {
