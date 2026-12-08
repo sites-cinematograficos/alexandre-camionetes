@@ -14,8 +14,8 @@
     height: 100svh;
     min-height: 0;
     max-width: 1600px;
-    grid-template-columns: minmax(270px, .72fr) minmax(0, 1.28fr);
-    gap: clamp(30px, 5vw, 88px);
+    grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr);
+    gap: clamp(28px, 4vw, 64px);
     padding: clamp(46px, 7vh, 92px) clamp(44px, 7vw, 116px);
     overflow: hidden;
   }
@@ -35,7 +35,7 @@
   }
 
   #entregas .capitulo h1 {
-    font-size: clamp(68px, 7.3vw, 116px);
+    font-size: clamp(60px, 6.6vw, 106px);
     line-height: .88;
     letter-spacing: -.065em;
     text-wrap: balance;
@@ -44,8 +44,8 @@
 
   #entregas .mural {
     position: relative;
-    width: min(100%, 960px);
-    height: min(76vh, 760px);
+    width: 100%;
+    height: min(70vh, 700px);
     max-width: none;
     aspect-ratio: auto;
     align-self: center;
@@ -58,10 +58,9 @@
     min-width: 0;
     margin: 0;
     overflow: hidden;
-    opacity: var(--entrada, 0);
-    clip-path: inset(0 0 calc((1 - var(--entrada, 0)) * 100%) 0 round 2px);
+    opacity: 1;
     transform: translate3d(0, var(--subida, 32px), 0);
-    will-change: opacity, clip-path, transform;
+    will-change: transform;
     box-shadow: 0 24px 70px rgba(0, 0, 0, .25);
   }
 
@@ -70,16 +69,14 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
-    filter: saturate(calc(.82 + var(--entrada, 0) * .18));
-    transform: scale(calc(1.045 - var(--entrada, 0) * .045));
-    will-change: transform, filter;
+    filter: saturate(.94);
   }
 
-  #entregas .mural .f17 { inset: 12% auto auto 2%; width: 57%; height: 70%; z-index: 2; }
-  #entregas .mural .f20 { inset: 1% 5% auto auto; width: 32%; height: 35%; z-index: 4; }
-  #entregas .mural .f21 { inset: 38% 0 auto auto; width: 31%; height: 37%; z-index: 3; }
-  #entregas .mural .f22 { inset: auto 19% 0 auto; width: 34%; height: 35%; z-index: 5; }
-  #entregas .mural .f23 { inset: auto auto 1% 5%; width: 31%; height: 34%; z-index: 4; }
+  #entregas .mural .f17 { inset: 8% auto auto 2%; width: 47%; height: 70%; z-index: 2; }
+  #entregas .mural .f20 { inset: 0 1% auto auto; width: 28%; height: 34%; z-index: 4; }
+  #entregas .mural .f21 { inset: 32% 0 auto auto; width: 29%; height: 35%; z-index: 3; }
+  #entregas .mural .f22 { inset: auto 17% 0 auto; width: 31%; height: 34%; z-index: 5; }
+  #entregas .mural .f23 { inset: auto auto 1% 7%; width: 29%; height: 33%; z-index: 4; }
 }
 
 @media (min-width: 761px) and (prefers-reduced-motion: reduce) {
@@ -90,5 +87,5 @@
       #040b13;
   }
 
-  #entregas .mural .foto { opacity: 1; clip-path: none; transform: none; }
+  #entregas .mural .foto { opacity: 1; transform: none; }
 }
