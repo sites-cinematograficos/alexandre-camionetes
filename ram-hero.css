@@ -1,0 +1,42 @@
+/* Experimento RAM V2: enquadramento integral e textos originais. */
+.cine{width:100%;max-width:none;margin:0;padding:0}
+.cine .stage{min-height:0;width:100%;max-width:none;height:100svh;margin:0;padding:0;isolation:isolate}
+.cine #hero-canvas{position:absolute;inset:0;display:block;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;z-index:2}
+.hero-poster{position:absolute;inset:0;display:block;background:#040b13;max-width:none;margin:0;padding:0;z-index:1}
+.hero-poster img{display:block;width:100%;height:100%;max-width:none;object-fit:cover;object-position:50% 50%}
+.cine .hero-shade{z-index:3;pointer-events:none}
+.cine .hero-story{z-index:4}
+.cine .stage:after{z-index:5}
+.has-hero-frame .hero-poster{opacity:0}
+.cine .hero-story{top:49%;right:auto;width:31%;min-height:330px}
+.cine .hero-scene p{font-size:clamp(2.3rem,3.7vw,4.5rem);max-width:100%;text-shadow:0 2px 20px #0009}
+.cine .hero-signature>span{font-size:clamp(1rem,1.35vw,1.3rem);margin-top:24px}
+.cine .hero-shade{background:linear-gradient(90deg,#02070be0, #02070b75 32%,transparent 65%),linear-gradient(0deg,#040b1360,transparent 30%)}
+.hero-black{position:absolute;inset:0;background:#040b13;opacity:var(--hero-black,0);pointer-events:none;z-index:6}
+@media(max-width:700px){
+ .cine .hero-story{top:22%;transform:none;left:6vw;width:88%;min-height:260px}
+ .cine .hero-scene p{font-size:clamp(2rem,9.2vw,3.7rem);line-height:1.07}
+ .cine .hero-signature>span{font-size:17px;line-height:1.45;margin-top:20px}
+ .hero-poster img{object-position:43.3% 50%}
+ .cine .hero-shade{background:linear-gradient(0deg,#040b1340,transparent 42%,#040b1310 60%,#040b13 88%)}
+}
+@media(prefers-reduced-motion:reduce){
+ .cine #hero-canvas,.hero-black{display:none}
+ .has-hero-frame .hero-poster{opacity:1}
+ .cine{height:auto}
+ .cine .stage{height:auto;min-height:100svh;padding:150px 0 70px}
+ .cine .hero-story{position:relative;top:auto;left:auto;right:auto;transform:none;width:44%;margin-left:var(--gutter);min-height:0}
+ .cine .hero-scene,.cine .hero-scene.hero-signature{display:block;position:relative;inset:auto;visibility:visible!important;opacity:1!important;transform:none!important;margin-bottom:35px}
+ .cine .hero-scene:last-child{margin-bottom:0}
+ .cine .hero-scene p{font-size:clamp(2rem,3.5vw,3.4rem)}
+}
+@media(prefers-reduced-motion:reduce) and (max-width:700px){
+ .cine .stage{padding:130px 6vw 320px}
+ .cine .hero-story{width:100%;margin:0}
+ .cine .hero-scene p{font-size:2rem}
+ .hero-poster img{object-position:50% 96%}
+}
+.cine.frames-unavailable{height:auto}
+.cine.frames-unavailable .stage{height:auto;min-height:100svh;padding:150px 0 300px}
+.cine.frames-unavailable .hero-story{position:relative;top:auto;transform:none}
+.cine.frames-unavailable .hero-scene{position:relative;inset:auto;visibility:visible;opacity:1!important;transform:none!important;margin-bottom:35px}

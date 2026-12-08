@@ -1,0 +1,21 @@
+{
+  "total": 144,
+  "startIndex": 1,
+  "padding": 3,
+  "duration": 23.578333,
+  "source": "IMG_9358.MOV",
+  "variants": {
+    "desktop": {
+      "width": 1440,
+      "bytes": 17270960,
+      "pattern": "assets/loja-frames/desktop/f_{index}.webp"
+    },
+    "mobile": {
+      "width": 1280,
+      "height": 720,
+      "fit": "contain",
+      "bytes": 20685118,
+      "pattern": "assets/loja-mobile-hq/f_{index}.webp"
+    }
+  }
+}

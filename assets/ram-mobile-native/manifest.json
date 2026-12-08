@@ -1,0 +1,90 @@
+{
+  "kind": "native-portrait-film",
+  "source": "fonte/ram/ram-mobile-01.mp4",
+  "sourceSha256": "44c4a01c5ee2aba5c0faba47d50719222bc6d91cc23f3a00bce46f750089d20e",
+  "total": 160,
+  "startIndex": 1,
+  "padding": 3,
+  "duration": 8,
+  "acts": [
+    0,
+    0.25,
+    0.5,
+    0.8125,
+    1
+  ],
+  "variants": {
+    "mobile": {
+      "width": 1080,
+      "height": 1920,
+      "fit": "native-portrait",
+      "pattern": "assets/ram-mobile-native/frames/f_{index}.webp",
+      "cacheFrames": 6,
+      "neighborRadius": 1,
+      "bytes": 59198970,
+      "framing": [
+        {
+          "at": 0,
+          "x": 0.5,
+          "y": 0.42
+        },
+        {
+          "at": 1,
+          "x": 0.5,
+          "y": 0.42
+        }
+      ],
+      "protectedRegions": [
+        {
+          "at": 0,
+          "left": 0.12,
+          "top": 0.32,
+          "right": 0.91,
+          "bottom": 0.76,
+          "role": "dianteira, farol e cabine próximos; close nativo"
+        },
+        {
+          "at": 0.25,
+          "left": 0.19,
+          "top": 0.33,
+          "right": 0.98,
+          "bottom": 0.72,
+          "role": "frente e cabine durante o recuo"
+        },
+        {
+          "at": 0.4,
+          "left": 0.24,
+          "top": 0.36,
+          "right": 1,
+          "bottom": 0.67,
+          "role": "revelação da carroceria"
+        },
+        {
+          "at": 0.6,
+          "left": 0.19,
+          "top": 0.38,
+          "right": 0.95,
+          "bottom": 0.65,
+          "role": "conjunto e paisagem"
+        },
+        {
+          "at": 0.82,
+          "left": 0.14,
+          "top": 0.375,
+          "right": 0.88,
+          "bottom": 0.62,
+          "role": "veículo completo"
+        },
+        {
+          "at": 1,
+          "left": 0.13,
+          "top": 0.375,
+          "right": 0.87,
+          "bottom": 0.61,
+          "role": "veículo completo no plano final"
+        }
+      ]
+    }
+  },
+  "note": "Integração experimental do vídeo aprovado. Faróis como no MP4; sem luzes artificiais, outpaint ou alteração da câmera."
+}

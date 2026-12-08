@@ -1,0 +1,10 @@
+@media (max-width: 760px) and (orientation: portrait) {
+  #loja.tour-chapters {
+    /* Leave enough native scroll distance for each of the four captions. */
+    height: calc(100dvh + 148svh);
+  }
+
+  #loja.tour-chapters .store-step {
+    transition-duration: .24s, .32s, .24s;
+  }
+}

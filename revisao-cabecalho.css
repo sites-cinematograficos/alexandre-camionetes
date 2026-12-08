@@ -1,0 +1,93 @@
+/* Navigation follows the image with curved falloff around the logo and links. */
+.revisao-editorial .site-header {
+  isolation: isolate;
+  background: transparent;
+  border: 0;
+}
+
+.revisao-editorial .site-header::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 -1.5rem;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 36rem 9rem at calc(100% - 12rem) 4%, #040b13fc 20%, #040b13df 54%, #040b1360 77%, transparent 100%);
+}
+
+.revisao-editorial.catalog-v4 .site-header::before {
+  background:
+    radial-gradient(ellipse 31rem 9rem at 94% 0%, #040b13fa 20%, #040b13cc 52%, transparent 100%),
+    radial-gradient(ellipse 18rem 8rem at 8% 0%, #040b13f0 18%, #040b1399 53%, transparent 100%);
+}
+
+.revisao-editorial .site-header nav {
+  gap: clamp(1.1rem, 3vw, 2.7rem);
+  font-weight: 600;
+  letter-spacing: .025em;
+}
+
+.revisao-editorial .site-header nav > a {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 8px 0;
+  border: 0;
+  background: transparent;
+  color: #fbf3e1;
+  text-shadow: 0 1px 8px #040b13, 0 1px 2px #040b13;
+  transition: color .2s ease;
+}
+
+.revisao-editorial .site-header nav > a::after { content: none; }
+
+.revisao-editorial .site-header nav > a:is(:hover, :focus-visible) { color: #ebcb79; }
+
+.revisao-editorial .site-header nav > a:focus-visible {
+  outline: none;
+  text-decoration: underline;
+  text-underline-offset: .4em;
+}
+
+.revisao-editorial .site-header .brand-file {
+  filter: drop-shadow(0 2px 5px #040b13) drop-shadow(0 1px 1px #040b13);
+}
+
+@media (max-width: 760px) {
+  .revisao-editorial .site-header { gap: .65rem; }
+  .revisao-editorial .site-header nav {
+    gap: clamp(.7rem, 3.7vw, 1rem);
+    font-size: clamp(.72rem, 3.5vw, .86rem);
+  }
+
+  .revisao-editorial .site-header::before,
+  .revisao-editorial.catalog-v4 .site-header::before {
+    inset-block-end: -1rem;
+    background:
+      radial-gradient(ellipse 62% 104% at 76% 12%, #040b13fc 30%, #040b13e6 56%, #040b1360 79%, transparent 100%),
+      radial-gradient(ellipse 39% 93% at 15% 8%, #040b13fc 21%, #040b13d9 55%, transparent 100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .revisao-editorial .site-header nav > a { transition: none; }
+}
+
+/* Keep the floating navigation legible without shading the copy below it. */
+.revisao-editorial.home-v4 .site-header::before {
+  content: none;
+}
+
+.revisao-editorial.home-v4 .site-header.is-on-light nav > a {
+  color: #132330;
+  text-shadow: 0 0 7px #f5efe3;
+}
+
+.revisao-editorial.home-v4 .site-header.is-on-light nav > a:is(:hover, :focus-visible) {
+  color: #735311;
+}
+
+.revisao-editorial.home-v4 .site-header.is-on-light .brand-file {
+  filter: brightness(0) saturate(100%) drop-shadow(0 0 4px #f5efe3);
+}

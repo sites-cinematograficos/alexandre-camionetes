@@ -1,0 +1,1074 @@
+[
+  {
+    "id": "AC-001",
+    "pasta": "Hilux SRV 2021",
+    "marca": "Toyota",
+    "modelo": "Hilux",
+    "versao": "SRV",
+    "ano": 2021,
+    "quilometragem": null,
+    "combustivel": "Diesel",
+    "cambio": null,
+    "tracao": "4x4",
+    "preco": 205000,
+    "motor": "Turbo diesel",
+    "detalhes": [
+      "Único dono",
+      "Toda revisada",
+      "4 pneus novos",
+      "Todos os filtros trocados",
+      "Excelente estado de conservação"
+    ],
+    "status": "selecionada",
+    "disponibilidadeConfirmada": false,
+    "fotos": [
+      {
+        "alt": "Toyota Hilux SRV 2021 ? vista dianteira em ?ngulo",
+        "src": "assets/estoque/AC-001/20261128-01-1000.webp",
+        "pequena": "assets/estoque/AC-001/20261128-01-480.webp",
+        "telaCheia": "assets/estoque/AC-001/20261128-01-full.webp"
+      },
+      {
+        "alt": "Toyota Hilux SRV 2021 ? foto 2",
+        "src": "assets/estoque/AC-001/20261128-02-1000.webp",
+        "pequena": "assets/estoque/AC-001/20261128-02-480.webp",
+        "telaCheia": "assets/estoque/AC-001/20261128-02-full.webp"
+      },
+      {
+        "alt": "Toyota Hilux SRV 2021 ? foto 3",
+        "src": "assets/estoque/AC-001/20261128-03-1000.webp",
+        "pequena": "assets/estoque/AC-001/20261128-03-480.webp",
+        "telaCheia": "assets/estoque/AC-001/20261128-03-full.webp"
+      },
+      {
+        "alt": "Toyota Hilux SRV 2021 ? foto 4",
+        "src": "assets/estoque/AC-001/20261128-04-1000.webp",
+        "pequena": "assets/estoque/AC-001/20261128-04-480.webp",
+        "telaCheia": "assets/estoque/AC-001/20261128-04-full.webp"
+      },
+      {
+        "alt": "Toyota Hilux SRV 2021 ? foto 5",
+        "src": "assets/estoque/AC-001/20261128-05-1000.webp",
+        "pequena": "assets/estoque/AC-001/20261128-05-480.webp",
+        "telaCheia": "assets/estoque/AC-001/20261128-05-full.webp"
+      },
+      {
+        "alt": "Toyota Hilux SRV 2021 ? foto 6",
+        "src": "assets/estoque/AC-001/20261128-06-1000.webp",
+        "pequena": "assets/estoque/AC-001/20261128-06-480.webp",
+        "telaCheia": "assets/estoque/AC-001/20261128-06-full.webp"
+      },
+      {
+        "alt": "Toyota Hilux SRV 2021 ? foto 7",
+        "src": "assets/estoque/AC-001/20261128-07-1000.webp",
+        "pequena": "assets/estoque/AC-001/20261128-07-480.webp",
+        "telaCheia": "assets/estoque/AC-001/20261128-07-full.webp"
+      }
+    ],
+    "pendencias": [
+      "Quilometragem não informada",
+      "Câmbio não informado",
+      "Disponibilidade atual a confirmar"
+    ],
+    "fonte": "materiais/fotografias-reais/Hilux SRV 2021/informaçoes.txt"
+  },
+  {
+    "id": "AC-002",
+    "pasta": "Ranger XLS 2023",
+    "marca": "Ford",
+    "modelo": "Ranger",
+    "versao": "XLS",
+    "ano": 2023,
+    "quilometragem": 110000,
+    "combustivel": "Diesel",
+    "cambio": "Automático",
+    "tracao": "4x4",
+    "preco": 152000,
+    "motor": "2.2 turbo diesel",
+    "detalhes": [
+      "Cabine dupla",
+      "Único dono",
+      "Revisões na concessionária",
+      "Toda revisada",
+      "4 pneus novos",
+      "IPVA 2026 pago",
+      "Manual e histórico de revisões disponíveis para consulta"
+    ],
+    "status": "selecionada",
+    "disponibilidadeConfirmada": false,
+    "fotos": [
+      {
+        "alt": "Ford Ranger XLS 2023 ? foto 1",
+        "pequena": "assets/estoque/AC-002/20261128-01-480.webp",
+        "src": "assets/estoque/AC-002/20261128-01-1000.webp",
+        "telaCheia": "assets/estoque/AC-002/20261128-01-full.webp"
+      },
+      {
+        "alt": "Ford Ranger XLS 2023 ? foto 2",
+        "pequena": "assets/estoque/AC-002/20261128-02-480.webp",
+        "src": "assets/estoque/AC-002/20261128-02-1000.webp",
+        "telaCheia": "assets/estoque/AC-002/20261128-02-full.webp"
+      },
+      {
+        "alt": "Ford Ranger XLS 2023 ? foto 3",
+        "pequena": "assets/estoque/AC-002/20261128-03-480.webp",
+        "src": "assets/estoque/AC-002/20261128-03-1000.webp",
+        "telaCheia": "assets/estoque/AC-002/20261128-03-full.webp"
+      },
+      {
+        "alt": "Ford Ranger XLS 2023 ? foto 4",
+        "pequena": "assets/estoque/AC-002/20261128-04-480.webp",
+        "src": "assets/estoque/AC-002/20261128-04-1000.webp",
+        "telaCheia": "assets/estoque/AC-002/20261128-04-full.webp"
+      },
+      {
+        "alt": "Ford Ranger XLS 2023 ? foto 5",
+        "pequena": "assets/estoque/AC-002/20261128-05-480.webp",
+        "src": "assets/estoque/AC-002/20261128-05-1000.webp",
+        "telaCheia": "assets/estoque/AC-002/20261128-05-full.webp"
+      },
+      {
+        "alt": "Ford Ranger XLS 2023 ? foto 6",
+        "pequena": "assets/estoque/AC-002/20261128-06-480.webp",
+        "src": "assets/estoque/AC-002/20261128-06-1000.webp",
+        "telaCheia": "assets/estoque/AC-002/20261128-06-full.webp"
+      },
+      {
+        "alt": "Ford Ranger XLS 2023 ? foto 7",
+        "pequena": "assets/estoque/AC-002/20261128-07-480.webp",
+        "src": "assets/estoque/AC-002/20261128-07-1000.webp",
+        "telaCheia": "assets/estoque/AC-002/20261128-07-full.webp"
+      },
+      {
+        "alt": "Ford Ranger XLS 2023 ? foto 8",
+        "pequena": "assets/estoque/AC-002/20261128-08-480.webp",
+        "src": "assets/estoque/AC-002/20261128-08-1000.webp",
+        "telaCheia": "assets/estoque/AC-002/20261128-08-full.webp"
+      },
+      {
+        "alt": "Ford Ranger XLS 2023 ? foto 9",
+        "pequena": "assets/estoque/AC-002/20261128-09-480.webp",
+        "src": "assets/estoque/AC-002/20261128-09-1000.webp",
+        "telaCheia": "assets/estoque/AC-002/20261128-09-full.webp"
+      },
+      {
+        "alt": "Ford Ranger XLS 2023 ? foto 10",
+        "pequena": "assets/estoque/AC-002/20261128-10-480.webp",
+        "src": "assets/estoque/AC-002/20261128-10-1000.webp",
+        "telaCheia": "assets/estoque/AC-002/20261128-10-full.webp"
+      }
+    ],
+    "pendencias": [
+      "Disponibilidade atual a confirmar"
+    ],
+    "fonte": "materiais/fotografias-reais/Ranger XLS 2023/informaçoes.txt"
+  },
+  {
+    "id": "AC-003",
+    "pasta": "S10 LS 2023",
+    "marca": "Chevrolet",
+    "modelo": "S10",
+    "versao": "LS",
+    "ano": 2023,
+    "quilometragem": 55000,
+    "combustivel": "Diesel",
+    "cambio": "Manual",
+    "tracao": "4x4",
+    "preco": 140000,
+    "motor": "2.8 turbo diesel",
+    "detalhes": [
+      "Cabine dupla",
+      "Único dono",
+      "4 pneus novos",
+      "Toda revisada",
+      "Excelente estado de conservação"
+    ],
+    "status": "selecionada",
+    "disponibilidadeConfirmada": false,
+    "fotos": [
+      {
+        "alt": "Chevrolet S10 LS 2023 ? foto 2",
+        "pequena": "assets/estoque/AC-003/20261128-02-480.webp",
+        "src": "assets/estoque/AC-003/20261128-02-1000.webp",
+        "telaCheia": "assets/estoque/AC-003/20261128-02-full.webp"
+      },
+      {
+        "alt": "Chevrolet S10 LS 2023 ? foto 1",
+        "pequena": "assets/estoque/AC-003/20261128-01-480.webp",
+        "src": "assets/estoque/AC-003/20261128-01-1000.webp",
+        "telaCheia": "assets/estoque/AC-003/20261128-01-full.webp"
+      },
+      {
+        "alt": "Chevrolet S10 LS 2023 ? foto 3",
+        "pequena": "assets/estoque/AC-003/20261128-03-480.webp",
+        "src": "assets/estoque/AC-003/20261128-03-1000.webp",
+        "telaCheia": "assets/estoque/AC-003/20261128-03-full.webp"
+      },
+      {
+        "alt": "Chevrolet S10 LS 2023 ? foto 4",
+        "pequena": "assets/estoque/AC-003/20261128-04-480.webp",
+        "src": "assets/estoque/AC-003/20261128-04-1000.webp",
+        "telaCheia": "assets/estoque/AC-003/20261128-04-full.webp"
+      },
+      {
+        "alt": "Chevrolet S10 LS 2023 ? foto 5",
+        "pequena": "assets/estoque/AC-003/20261128-05-480.webp",
+        "src": "assets/estoque/AC-003/20261128-05-1000.webp",
+        "telaCheia": "assets/estoque/AC-003/20261128-05-full.webp"
+      },
+      {
+        "alt": "Chevrolet S10 LS 2023 ? foto 6",
+        "pequena": "assets/estoque/AC-003/20261128-06-480.webp",
+        "src": "assets/estoque/AC-003/20261128-06-1000.webp",
+        "telaCheia": "assets/estoque/AC-003/20261128-06-full.webp"
+      },
+      {
+        "alt": "Chevrolet S10 LS 2023 ? foto 7",
+        "pequena": "assets/estoque/AC-003/20261128-07-480.webp",
+        "src": "assets/estoque/AC-003/20261128-07-1000.webp",
+        "telaCheia": "assets/estoque/AC-003/20261128-07-full.webp"
+      },
+      {
+        "alt": "Chevrolet S10 LS 2023 ? foto 8",
+        "pequena": "assets/estoque/AC-003/20261128-08-480.webp",
+        "src": "assets/estoque/AC-003/20261128-08-1000.webp",
+        "telaCheia": "assets/estoque/AC-003/20261128-08-full.webp"
+      },
+      {
+        "alt": "Chevrolet S10 LS 2023 ? foto 9",
+        "pequena": "assets/estoque/AC-003/20261128-09-480.webp",
+        "src": "assets/estoque/AC-003/20261128-09-1000.webp",
+        "telaCheia": "assets/estoque/AC-003/20261128-09-full.webp"
+      },
+      {
+        "alt": "Chevrolet S10 LS 2023 ? foto 10",
+        "pequena": "assets/estoque/AC-003/20261128-10-480.webp",
+        "src": "assets/estoque/AC-003/20261128-10-1000.webp",
+        "telaCheia": "assets/estoque/AC-003/20261128-10-full.webp"
+      },
+      {
+        "alt": "Chevrolet S10 LS 2023 ? foto 11",
+        "pequena": "assets/estoque/AC-003/20261128-11-480.webp",
+        "src": "assets/estoque/AC-003/20261128-11-1000.webp",
+        "telaCheia": "assets/estoque/AC-003/20261128-11-full.webp"
+      }
+    ],
+    "pendencias": [
+      "Disponibilidade atual a confirmar"
+    ],
+    "fonte": "materiais/fotografias-reais/S10 LS 2023/informaçoes.txt"
+  },
+  {
+    "id": "AC-004",
+    "folder": "Ford ranger 2025 limited +",
+    "files": [
+      "WhatsApp Image 2026-11-15 at 17.22.28.jpeg",
+      "HILUX (19).png",
+      "HILUX (20).png",
+      "HILUX (22).png",
+      "HILUX (23).png"
+    ],
+    "marca": "Ford",
+    "modelo": "Ranger",
+    "versao": "Limited +",
+    "ano": 2025,
+    "quilometragem": 80000,
+    "combustivel": "Diesel",
+    "cambio": null,
+    "tracao": "4x4",
+    "motor": "Turbo diesel",
+    "preco": 282000,
+    "precoLabel": "R$ 282.000,00",
+    "precoNota": "Referência FIPE na troca",
+    "detalhes": [
+      "4 pneus novos",
+      "Toda revisada",
+      "Garantia de fábrica até 2030",
+      "Revisões feitas na concessionária",
+      "Manual, nota fiscal e chave reserva",
+      "Uso urbano",
+      "Sem retoque de pintura",
+      "Valor FIPE informado para negociação na troca"
+    ],
+    "pendencias": [
+      "Valor informado como referência FIPE na troca; confirmar composição final."
+    ],
+    "status": "selecionada",
+    "disponibilidadeConfirmada": false,
+    "fotos": [
+      {
+        "alt": "Ford Ranger Limited+ 2025 ? vista dianteira em ?ngulo",
+        "src": "assets/estoque/AC-004/20261128-01-1000.webp",
+        "pequena": "assets/estoque/AC-004/20261128-01-480.webp",
+        "telaCheia": "assets/estoque/AC-004/20261128-01-full.webp"
+      },
+      {
+        "alt": "Ford Ranger Limited+ 2025 ? foto 2",
+        "src": "assets/estoque/AC-004/20261128-02-1000.webp",
+        "pequena": "assets/estoque/AC-004/20261128-02-480.webp",
+        "telaCheia": "assets/estoque/AC-004/20261128-02-full.webp"
+      },
+      {
+        "alt": "Ford Ranger Limited+ 2025 ? foto 3",
+        "src": "assets/estoque/AC-004/20261128-03-1000.webp",
+        "pequena": "assets/estoque/AC-004/20261128-03-480.webp",
+        "telaCheia": "assets/estoque/AC-004/20261128-03-full.webp"
+      },
+      {
+        "alt": "Ford Ranger Limited+ 2025 ? foto 4",
+        "src": "assets/estoque/AC-004/20261128-04-1000.webp",
+        "pequena": "assets/estoque/AC-004/20261128-04-480.webp",
+        "telaCheia": "assets/estoque/AC-004/20261128-04-full.webp"
+      },
+      {
+        "alt": "Ford Ranger Limited+ 2025 ? foto 5",
+        "src": "assets/estoque/AC-004/20261128-05-1000.webp",
+        "pequena": "assets/estoque/AC-004/20261128-05-480.webp",
+        "telaCheia": "assets/estoque/AC-004/20261128-05-full.webp"
+      },
+      {
+        "alt": "Ford Ranger Limited+ 2025 ? foto 6",
+        "src": "assets/estoque/AC-004/20261128-06-1000.webp",
+        "pequena": "assets/estoque/AC-004/20261128-06-480.webp",
+        "telaCheia": "assets/estoque/AC-004/20261128-06-full.webp"
+      },
+      {
+        "alt": "Ford Ranger Limited+ 2025 ? foto 7",
+        "src": "assets/estoque/AC-004/20261128-07-1000.webp",
+        "pequena": "assets/estoque/AC-004/20261128-07-480.webp",
+        "telaCheia": "assets/estoque/AC-004/20261128-07-full.webp"
+      },
+      {
+        "alt": "Ford Ranger Limited+ 2025 ? foto 8",
+        "src": "assets/estoque/AC-004/20261128-08-1000.webp",
+        "pequena": "assets/estoque/AC-004/20261128-08-480.webp",
+        "telaCheia": "assets/estoque/AC-004/20261128-08-full.webp"
+      },
+      {
+        "alt": "Ford Ranger Limited+ 2025 ? foto 9",
+        "src": "assets/estoque/AC-004/20261128-09-1000.webp",
+        "pequena": "assets/estoque/AC-004/20261128-09-480.webp",
+        "telaCheia": "assets/estoque/AC-004/20261128-09-full.webp"
+      },
+      {
+        "alt": "Ford Ranger Limited+ 2025 ? foto 10",
+        "src": "assets/estoque/AC-004/20261128-10-1000.webp",
+        "pequena": "assets/estoque/AC-004/20261128-10-480.webp",
+        "telaCheia": "assets/estoque/AC-004/20261128-10-full.webp"
+      }
+    ],
+    "fonte": "materiais/fotografias-reais/Ford ranger 2025 limited +/informaçoes.txt"
+  },
+  {
+    "id": "AC-005",
+    "folder": "Ford ranger XLT 2022",
+    "files": [
+      "RANGER 1.jpeg",
+      "RANGER 2.jpeg",
+      "RANGER 3.jpeg",
+      "RANGER 4.jpeg",
+      "RANGER 5.jpeg",
+      "RANGER 6.jpeg",
+      "RANGER 7.jpeg",
+      "RANGER 8.jpeg",
+      "RANGER 9.jpeg",
+      "RANGER 10.jpeg",
+      "RANGER 11.jpeg",
+      "RANGER 12.jpeg"
+    ],
+    "marca": "Ford",
+    "modelo": "Ranger",
+    "versao": "XLT",
+    "ano": 2022,
+    "quilometragem": 100000,
+    "combustivel": "Diesel",
+    "cambio": null,
+    "tracao": "4x4",
+    "motor": null,
+    "preco": 151000,
+    "precoNota": "Referência FIPE · sujeito à confirmação",
+    "detalhes": [
+      "Segundo dono",
+      "Chave reserva",
+      "Versão completa",
+      "Toda revisada",
+      "Valor informado com referência FIPE"
+    ],
+    "pendencias": [
+      "Câmbio e motorização não informados."
+    ],
+    "status": "selecionada",
+    "disponibilidadeConfirmada": false,
+    "fotos": [
+      {
+        "src": "assets/estoque/AC-005/01-1000.webp",
+        "pequena": "assets/estoque/AC-005/01-480.webp",
+        "telaCheia": "assets/estoque/AC-005/01-full.webp",
+        "alt": "Ford Ranger 2022 — foto 1"
+      },
+      {
+        "src": "assets/estoque/AC-005/02-1000.webp",
+        "pequena": "assets/estoque/AC-005/02-480.webp",
+        "telaCheia": "assets/estoque/AC-005/02-full.webp",
+        "alt": "Ford Ranger 2022 — foto 2"
+      },
+      {
+        "src": "assets/estoque/AC-005/03-1000.webp",
+        "pequena": "assets/estoque/AC-005/03-480.webp",
+        "telaCheia": "assets/estoque/AC-005/03-full.webp",
+        "alt": "Ford Ranger 2022 — foto 3"
+      },
+      {
+        "src": "assets/estoque/AC-005/04-1000.webp",
+        "pequena": "assets/estoque/AC-005/04-480.webp",
+        "telaCheia": "assets/estoque/AC-005/04-full.webp",
+        "alt": "Ford Ranger 2022 — foto 4"
+      },
+      {
+        "src": "assets/estoque/AC-005/05-1000.webp",
+        "pequena": "assets/estoque/AC-005/05-480.webp",
+        "telaCheia": "assets/estoque/AC-005/05-full.webp",
+        "alt": "Ford Ranger 2022 — foto 5"
+      },
+      {
+        "src": "assets/estoque/AC-005/06-1000.webp",
+        "pequena": "assets/estoque/AC-005/06-480.webp",
+        "telaCheia": "assets/estoque/AC-005/06-full.webp",
+        "alt": "Ford Ranger 2022 — foto 6"
+      },
+      {
+        "src": "assets/estoque/AC-005/07-1000.webp",
+        "pequena": "assets/estoque/AC-005/07-480.webp",
+        "telaCheia": "assets/estoque/AC-005/07-full.webp",
+        "alt": "Ford Ranger 2022 — foto 7"
+      },
+      {
+        "src": "assets/estoque/AC-005/08-1000.webp",
+        "pequena": "assets/estoque/AC-005/08-480.webp",
+        "telaCheia": "assets/estoque/AC-005/08-full.webp",
+        "alt": "Ford Ranger 2022 — foto 8"
+      },
+      {
+        "src": "assets/estoque/AC-005/09-1000.webp",
+        "pequena": "assets/estoque/AC-005/09-480.webp",
+        "telaCheia": "assets/estoque/AC-005/09-full.webp",
+        "alt": "Ford Ranger 2022 — foto 9"
+      },
+      {
+        "src": "assets/estoque/AC-005/10-1000.webp",
+        "pequena": "assets/estoque/AC-005/10-480.webp",
+        "telaCheia": "assets/estoque/AC-005/10-full.webp",
+        "alt": "Ford Ranger 2022 — foto 10"
+      },
+      {
+        "src": "assets/estoque/AC-005/11-1000.webp",
+        "pequena": "assets/estoque/AC-005/11-480.webp",
+        "telaCheia": "assets/estoque/AC-005/11-full.webp",
+        "alt": "Ford Ranger 2022 — foto 11"
+      },
+      {
+        "src": "assets/estoque/AC-005/12-1000.webp",
+        "pequena": "assets/estoque/AC-005/12-480.webp",
+        "telaCheia": "assets/estoque/AC-005/12-full.webp",
+        "alt": "Ford Ranger 2022 — foto 12"
+      }
+    ],
+    "fonte": "materiais/fotografias-reais/Ford ranger XLT 2022/informaçoes.txt"
+  },
+  {
+    "id": "AC-006",
+    "folder": "Hilux SR 2022",
+    "files": [
+      "WhatsApp Image 2026-11-15 at 17.21.58.jpeg",
+      "HILUX 1.jpeg",
+      "HILUX 2.jpeg"
+    ],
+    "marca": "Toyota",
+    "modelo": "Hilux",
+    "versao": "SR",
+    "ano": 2022,
+    "quilometragem": 122000,
+    "combustivel": "Diesel",
+    "cambio": null,
+    "tracao": "4x4",
+    "motor": null,
+    "preco": 195000,
+    "detalhes": [
+      "Toda revisada",
+      "Rodas de liga leve",
+      "4 pneus em bom estado",
+      "Manual, nota fiscal e chave reserva",
+      "Bancos em couro",
+      "Praticamente toda original"
+    ],
+    "pendencias": [
+      "Câmbio e motorização não informados."
+    ],
+    "status": "selecionada",
+    "disponibilidadeConfirmada": false,
+    "fotos": [
+      {
+        "alt": "Toyota Hilux SR 2022 ? vista dianteira em ?ngulo",
+        "src": "assets/estoque/AC-006/20261128-01-1000.webp",
+        "pequena": "assets/estoque/AC-006/20261128-01-480.webp",
+        "telaCheia": "assets/estoque/AC-006/20261128-01-full.webp"
+      },
+      {
+        "alt": "Toyota Hilux SR 2022 ? foto 2",
+        "src": "assets/estoque/AC-006/20261128-02-1000.webp",
+        "pequena": "assets/estoque/AC-006/20261128-02-480.webp",
+        "telaCheia": "assets/estoque/AC-006/20261128-02-full.webp"
+      },
+      {
+        "alt": "Toyota Hilux SR 2022 ? foto 3",
+        "src": "assets/estoque/AC-006/20261128-03-1000.webp",
+        "pequena": "assets/estoque/AC-006/20261128-03-480.webp",
+        "telaCheia": "assets/estoque/AC-006/20261128-03-full.webp"
+      },
+      {
+        "alt": "Toyota Hilux SR 2022 ? foto 4",
+        "src": "assets/estoque/AC-006/20261128-04-1000.webp",
+        "pequena": "assets/estoque/AC-006/20261128-04-480.webp",
+        "telaCheia": "assets/estoque/AC-006/20261128-04-full.webp"
+      },
+      {
+        "alt": "Toyota Hilux SR 2022 ? foto 5",
+        "src": "assets/estoque/AC-006/20261128-05-1000.webp",
+        "pequena": "assets/estoque/AC-006/20261128-05-480.webp",
+        "telaCheia": "assets/estoque/AC-006/20261128-05-full.webp"
+      },
+      {
+        "alt": "Toyota Hilux SR 2022 ? foto 6",
+        "src": "assets/estoque/AC-006/20261128-06-1000.webp",
+        "pequena": "assets/estoque/AC-006/20261128-06-480.webp",
+        "telaCheia": "assets/estoque/AC-006/20261128-06-full.webp"
+      },
+      {
+        "alt": "Toyota Hilux SR 2022 ? foto 7",
+        "src": "assets/estoque/AC-006/20261128-07-1000.webp",
+        "pequena": "assets/estoque/AC-006/20261128-07-480.webp",
+        "telaCheia": "assets/estoque/AC-006/20261128-07-full.webp"
+      },
+      {
+        "alt": "Toyota Hilux SR 2022 ? foto 8",
+        "src": "assets/estoque/AC-006/20261128-08-1000.webp",
+        "pequena": "assets/estoque/AC-006/20261128-08-480.webp",
+        "telaCheia": "assets/estoque/AC-006/20261128-08-full.webp"
+      },
+      {
+        "alt": "Toyota Hilux SR 2022 ? foto 9",
+        "src": "assets/estoque/AC-006/20261128-09-1000.webp",
+        "pequena": "assets/estoque/AC-006/20261128-09-480.webp",
+        "telaCheia": "assets/estoque/AC-006/20261128-09-full.webp"
+      }
+    ],
+    "fonte": "materiais/fotografias-reais/Hilux SR 2022/informaçoes.txt"
+  },
+  {
+    "id": "AC-007",
+    "folder": "Hilux SRV 2021 vermelha",
+    "files": [
+      "hilux 1.jpeg",
+      "hilux 2.jpeg",
+      "hilux 3.jpeg",
+      "hilux 4.jpeg",
+      "hilux 5.jpeg",
+      "hilux 6.jpeg",
+      "hilux 7.jpeg",
+      "hilux 8.jpeg",
+      "hilux 9.jpeg",
+      "hilux 10.jpeg",
+      "hilux 11.jpeg"
+    ],
+    "marca": "Toyota",
+    "modelo": "Hilux",
+    "versao": "SRV · vermelha",
+    "ano": 2021,
+    "quilometragem": null,
+    "combustivel": "Diesel",
+    "cambio": null,
+    "tracao": "4x4",
+    "motor": "Turbo diesel",
+    "preco": 205000,
+    "detalhes": [
+      "Todos os filtros trocados",
+      "Manual e chave reserva",
+      "Toda revisada",
+      "Impecável",
+      "Procedência total",
+      "Único dono"
+    ],
+    "pendencias": [
+      "Quilometragem e câmbio não informados."
+    ],
+    "status": "selecionada",
+    "disponibilidadeConfirmada": false,
+    "fotos": [
+      {
+        "src": "assets/estoque/AC-007/01-1000.webp",
+        "pequena": "assets/estoque/AC-007/01-480.webp",
+        "telaCheia": "assets/estoque/AC-007/01-full.webp",
+        "alt": "Toyota Hilux 2021 — foto 1"
+      },
+      {
+        "src": "assets/estoque/AC-007/02-1000.webp",
+        "pequena": "assets/estoque/AC-007/02-480.webp",
+        "telaCheia": "assets/estoque/AC-007/02-full.webp",
+        "alt": "Toyota Hilux 2021 — foto 2"
+      },
+      {
+        "src": "assets/estoque/AC-007/03-1000.webp",
+        "pequena": "assets/estoque/AC-007/03-480.webp",
+        "telaCheia": "assets/estoque/AC-007/03-full.webp",
+        "alt": "Toyota Hilux 2021 — foto 3"
+      },
+      {
+        "src": "assets/estoque/AC-007/04-1000.webp",
+        "pequena": "assets/estoque/AC-007/04-480.webp",
+        "telaCheia": "assets/estoque/AC-007/04-full.webp",
+        "alt": "Toyota Hilux 2021 — foto 4"
+      },
+      {
+        "src": "assets/estoque/AC-007/05-1000.webp",
+        "pequena": "assets/estoque/AC-007/05-480.webp",
+        "telaCheia": "assets/estoque/AC-007/05-full.webp",
+        "alt": "Toyota Hilux 2021 — foto 5"
+      },
+      {
+        "src": "assets/estoque/AC-007/06-1000.webp",
+        "pequena": "assets/estoque/AC-007/06-480.webp",
+        "telaCheia": "assets/estoque/AC-007/06-full.webp",
+        "alt": "Toyota Hilux 2021 — foto 6"
+      },
+      {
+        "src": "assets/estoque/AC-007/07-1000.webp",
+        "pequena": "assets/estoque/AC-007/07-480.webp",
+        "telaCheia": "assets/estoque/AC-007/07-full.webp",
+        "alt": "Toyota Hilux 2021 — foto 7"
+      },
+      {
+        "src": "assets/estoque/AC-007/08-1000.webp",
+        "pequena": "assets/estoque/AC-007/08-480.webp",
+        "telaCheia": "assets/estoque/AC-007/08-full.webp",
+        "alt": "Toyota Hilux 2021 — foto 8"
+      },
+      {
+        "src": "assets/estoque/AC-007/09-1000.webp",
+        "pequena": "assets/estoque/AC-007/09-480.webp",
+        "telaCheia": "assets/estoque/AC-007/09-full.webp",
+        "alt": "Toyota Hilux 2021 — foto 9"
+      },
+      {
+        "src": "assets/estoque/AC-007/10-1000.webp",
+        "pequena": "assets/estoque/AC-007/10-480.webp",
+        "telaCheia": "assets/estoque/AC-007/10-full.webp",
+        "alt": "Toyota Hilux 2021 — foto 10"
+      },
+      {
+        "src": "assets/estoque/AC-007/11-1000.webp",
+        "pequena": "assets/estoque/AC-007/11-480.webp",
+        "telaCheia": "assets/estoque/AC-007/11-full.webp",
+        "alt": "Toyota Hilux 2021 — foto 11"
+      }
+    ],
+    "fonte": "materiais/fotografias-reais/Hilux SRV 2021 vermelha/informaçoes.txt"
+  },
+  {
+    "id": "AC-008",
+    "folder": "Toyota Hilux 2019 STD",
+    "files": [
+      "HILUX 1.jpeg",
+      "HILUX 2.jpeg",
+      "HILUX 3.jpeg",
+      "HILUX 4.jpeg",
+      "HILUX 5.jpeg",
+      "HILUX 6.jpeg",
+      "HILUX 7.jpeg",
+      "HILUX 8.jpeg",
+      "HILUX 9.jpeg",
+      "HILUX 10.jpeg",
+      "HILUX 11.jpeg"
+    ],
+    "marca": "Toyota",
+    "modelo": "Hilux",
+    "versao": "STD",
+    "ano": 2019,
+    "quilometragem": 97000,
+    "combustivel": "Diesel",
+    "cambio": null,
+    "tracao": "4x4",
+    "motor": "Turbo diesel",
+    "preco": 150000,
+    "detalhes": [
+      "Toda revisada",
+      "4 pneus em bom estado",
+      "Impecável",
+      "Procedência total"
+    ],
+    "pendencias": [
+      "Câmbio não informado."
+    ],
+    "status": "selecionada",
+    "disponibilidadeConfirmada": false,
+    "fotos": [
+      {
+        "src": "assets/estoque/AC-008/01-1000.webp",
+        "pequena": "assets/estoque/AC-008/01-480.webp",
+        "telaCheia": "assets/estoque/AC-008/01-full.webp",
+        "alt": "Toyota Hilux 2019 — foto 1"
+      },
+      {
+        "src": "assets/estoque/AC-008/02-1000.webp",
+        "pequena": "assets/estoque/AC-008/02-480.webp",
+        "telaCheia": "assets/estoque/AC-008/02-full.webp",
+        "alt": "Toyota Hilux 2019 — foto 2"
+      },
+      {
+        "src": "assets/estoque/AC-008/03-1000.webp",
+        "pequena": "assets/estoque/AC-008/03-480.webp",
+        "telaCheia": "assets/estoque/AC-008/03-full.webp",
+        "alt": "Toyota Hilux 2019 — foto 3"
+      },
+      {
+        "src": "assets/estoque/AC-008/04-1000.webp",
+        "pequena": "assets/estoque/AC-008/04-480.webp",
+        "telaCheia": "assets/estoque/AC-008/04-full.webp",
+        "alt": "Toyota Hilux 2019 — foto 4"
+      },
+      {
+        "src": "assets/estoque/AC-008/05-1000.webp",
+        "pequena": "assets/estoque/AC-008/05-480.webp",
+        "telaCheia": "assets/estoque/AC-008/05-full.webp",
+        "alt": "Toyota Hilux 2019 — foto 5"
+      },
+      {
+        "src": "assets/estoque/AC-008/06-1000.webp",
+        "pequena": "assets/estoque/AC-008/06-480.webp",
+        "telaCheia": "assets/estoque/AC-008/06-full.webp",
+        "alt": "Toyota Hilux 2019 — foto 6"
+      },
+      {
+        "src": "assets/estoque/AC-008/07-1000.webp",
+        "pequena": "assets/estoque/AC-008/07-480.webp",
+        "telaCheia": "assets/estoque/AC-008/07-full.webp",
+        "alt": "Toyota Hilux 2019 — foto 7"
+      },
+      {
+        "src": "assets/estoque/AC-008/08-1000.webp",
+        "pequena": "assets/estoque/AC-008/08-480.webp",
+        "telaCheia": "assets/estoque/AC-008/08-full.webp",
+        "alt": "Toyota Hilux 2019 — foto 8"
+      },
+      {
+        "src": "assets/estoque/AC-008/09-1000.webp",
+        "pequena": "assets/estoque/AC-008/09-480.webp",
+        "telaCheia": "assets/estoque/AC-008/09-full.webp",
+        "alt": "Toyota Hilux 2019 — foto 9"
+      },
+      {
+        "src": "assets/estoque/AC-008/10-1000.webp",
+        "pequena": "assets/estoque/AC-008/10-480.webp",
+        "telaCheia": "assets/estoque/AC-008/10-full.webp",
+        "alt": "Toyota Hilux 2019 — foto 10"
+      },
+      {
+        "src": "assets/estoque/AC-008/11-1000.webp",
+        "pequena": "assets/estoque/AC-008/11-480.webp",
+        "telaCheia": "assets/estoque/AC-008/11-full.webp",
+        "alt": "Toyota Hilux 2019 — foto 11"
+      }
+    ],
+    "fonte": "materiais/fotografias-reais/Toyota Hilux 2019 STD/informaçoes.txt"
+  },
+  {
+    "id": "AC-009",
+    "folder": "Toyota Hilux 2020 SR",
+    "files": [
+      "WhatsApp Image 2026-11-26 at 08.16.29.jpeg",
+      "hilux 1.jpeg",
+      "hilux 2.jpeg",
+      "hilux 3.jpeg",
+      "hilux 4.jpeg",
+      "hilux 5.jpeg",
+      "hilux 6.jpeg",
+      "hilux 7.jpeg",
+      "hilux 8.jpeg"
+    ],
+    "marca": "Toyota",
+    "modelo": "Hilux",
+    "versao": "SR",
+    "ano": 2020,
+    "quilometragem": null,
+    "combustivel": "Diesel",
+    "cambio": null,
+    "tracao": "4x4",
+    "motor": "Turbo diesel",
+    "preco": 180000,
+    "detalhes": [
+      "Toda revisada",
+      "4 pneus novos",
+      "Bancos em couro",
+      "Manual e chave reserva",
+      "Impecável",
+      "Procedência total"
+    ],
+    "pendencias": [
+      "Quilometragem e câmbio não informados."
+    ],
+    "status": "selecionada",
+    "disponibilidadeConfirmada": false,
+    "fotos": [
+      {
+        "src": "assets/estoque/AC-009/01-1000.webp",
+        "pequena": "assets/estoque/AC-009/01-480.webp",
+        "telaCheia": "assets/estoque/AC-009/01-full.webp",
+        "alt": "Toyota Hilux 2020 — foto 1"
+      },
+      {
+        "src": "assets/estoque/AC-009/02-1000.webp",
+        "pequena": "assets/estoque/AC-009/02-480.webp",
+        "telaCheia": "assets/estoque/AC-009/02-full.webp",
+        "alt": "Toyota Hilux 2020 — foto 2"
+      },
+      {
+        "src": "assets/estoque/AC-009/03-1000.webp",
+        "pequena": "assets/estoque/AC-009/03-480.webp",
+        "telaCheia": "assets/estoque/AC-009/03-full.webp",
+        "alt": "Toyota Hilux 2020 — foto 3"
+      },
+      {
+        "src": "assets/estoque/AC-009/04-1000.webp",
+        "pequena": "assets/estoque/AC-009/04-480.webp",
+        "telaCheia": "assets/estoque/AC-009/04-full.webp",
+        "alt": "Toyota Hilux 2020 — foto 4"
+      },
+      {
+        "src": "assets/estoque/AC-009/05-1000.webp",
+        "pequena": "assets/estoque/AC-009/05-480.webp",
+        "telaCheia": "assets/estoque/AC-009/05-full.webp",
+        "alt": "Toyota Hilux 2020 — foto 5"
+      },
+      {
+        "src": "assets/estoque/AC-009/06-1000.webp",
+        "pequena": "assets/estoque/AC-009/06-480.webp",
+        "telaCheia": "assets/estoque/AC-009/06-full.webp",
+        "alt": "Toyota Hilux 2020 — foto 6"
+      },
+      {
+        "src": "assets/estoque/AC-009/07-1000.webp",
+        "pequena": "assets/estoque/AC-009/07-480.webp",
+        "telaCheia": "assets/estoque/AC-009/07-full.webp",
+        "alt": "Toyota Hilux 2020 — foto 7"
+      },
+      {
+        "src": "assets/estoque/AC-009/08-1000.webp",
+        "pequena": "assets/estoque/AC-009/08-480.webp",
+        "telaCheia": "assets/estoque/AC-009/08-full.webp",
+        "alt": "Toyota Hilux 2020 — foto 8"
+      },
+      {
+        "src": "assets/estoque/AC-009/09-1000.webp",
+        "pequena": "assets/estoque/AC-009/09-480.webp",
+        "telaCheia": "assets/estoque/AC-009/09-full.webp",
+        "alt": "Toyota Hilux 2020 — foto 9"
+      }
+    ],
+    "fonte": "materiais/fotografias-reais/Toyota Hilux 2020 SR/informaçoes.txt"
+  },
+  {
+    "id": "AC-010",
+    "folder": "triton GL 2024",
+    "files": [
+      "TRITON 1.jpeg",
+      "TRITON 2.jpeg",
+      "WhatsApp Image 2026-10-16 at 15.30.59.jpeg"
+    ],
+    "marca": "Mitsubishi",
+    "modelo": "Triton",
+    "versao": "GL",
+    "ano": 2024,
+    "quilometragem": 76000,
+    "combustivel": "Diesel",
+    "cambio": null,
+    "tracao": "4x4",
+    "motor": "Turbo diesel",
+    "preco": 148000,
+    "detalhes": [
+      "Uso exclusivamente urbano",
+      "4 pneus novos",
+      "Rodas de liga leve novas",
+      "Bancos em couro",
+      "Multimídia com câmera de ré",
+      "Estribos laterais",
+      "Capota marítima",
+      "Toda revisada"
+    ],
+    "pendencias": [
+      "Câmbio e motorização não informados."
+    ],
+    "status": "selecionada",
+    "disponibilidadeConfirmada": false,
+    "fotos": [
+      {
+        "alt": "Mitsubishi Triton GL 2024 ? vista dianteira em ?ngulo",
+        "src": "assets/estoque/AC-010/20261128-01-1000.webp",
+        "pequena": "assets/estoque/AC-010/20261128-01-480.webp",
+        "telaCheia": "assets/estoque/AC-010/20261128-01-full.webp"
+      },
+      {
+        "alt": "Mitsubishi Triton GL 2024 ? foto 2",
+        "src": "assets/estoque/AC-010/20261128-02-1000.webp",
+        "pequena": "assets/estoque/AC-010/20261128-02-480.webp",
+        "telaCheia": "assets/estoque/AC-010/20261128-02-full.webp"
+      },
+      {
+        "alt": "Mitsubishi Triton GL 2024 ? foto 3",
+        "src": "assets/estoque/AC-010/20261128-03-1000.webp",
+        "pequena": "assets/estoque/AC-010/20261128-03-480.webp",
+        "telaCheia": "assets/estoque/AC-010/20261128-03-full.webp"
+      },
+      {
+        "alt": "Mitsubishi Triton GL 2024 ? foto 4",
+        "src": "assets/estoque/AC-010/20261128-04-1000.webp",
+        "pequena": "assets/estoque/AC-010/20261128-04-480.webp",
+        "telaCheia": "assets/estoque/AC-010/20261128-04-full.webp"
+      },
+      {
+        "alt": "Mitsubishi Triton GL 2024 ? foto 5",
+        "src": "assets/estoque/AC-010/20261128-05-1000.webp",
+        "pequena": "assets/estoque/AC-010/20261128-05-480.webp",
+        "telaCheia": "assets/estoque/AC-010/20261128-05-full.webp"
+      },
+      {
+        "alt": "Mitsubishi Triton GL 2024 ? foto 6",
+        "src": "assets/estoque/AC-010/20261128-06-1000.webp",
+        "pequena": "assets/estoque/AC-010/20261128-06-480.webp",
+        "telaCheia": "assets/estoque/AC-010/20261128-06-full.webp"
+      },
+      {
+        "alt": "Mitsubishi Triton GL 2024 ? foto 7",
+        "src": "assets/estoque/AC-010/20261128-07-1000.webp",
+        "pequena": "assets/estoque/AC-010/20261128-07-480.webp",
+        "telaCheia": "assets/estoque/AC-010/20261128-07-full.webp"
+      },
+      {
+        "alt": "Mitsubishi Triton GL 2024 ? foto 8",
+        "src": "assets/estoque/AC-010/20261128-08-1000.webp",
+        "pequena": "assets/estoque/AC-010/20261128-08-480.webp",
+        "telaCheia": "assets/estoque/AC-010/20261128-08-full.webp"
+      },
+      {
+        "alt": "Mitsubishi Triton GL 2024 ? foto 9",
+        "src": "assets/estoque/AC-010/20261128-09-1000.webp",
+        "pequena": "assets/estoque/AC-010/20261128-09-480.webp",
+        "telaCheia": "assets/estoque/AC-010/20261128-09-full.webp"
+      },
+      {
+        "alt": "Mitsubishi Triton GL 2024 ? foto 10",
+        "src": "assets/estoque/AC-010/20261128-10-1000.webp",
+        "pequena": "assets/estoque/AC-010/20261128-10-480.webp",
+        "telaCheia": "assets/estoque/AC-010/20261128-10-full.webp"
+      }
+    ],
+    "fonte": "materiais/fotografias-reais/triton GL 2024/informaçoes.txt"
+  },
+  {
+    "id": "AC-011",
+    "folder": "Vw amarok 2023 confort",
+    "files": [
+      "amarok 1.jpeg",
+      "amarok 2.jpeg",
+      "amarok 3.jpeg",
+      "amarok 4.jpeg",
+      "amarok 5.jpeg",
+      "amarok 6.jpeg",
+      "amarok 7.jpeg",
+      "amarok 8.jpeg",
+      "amarok 9.jpeg",
+      "amarok 10.jpeg"
+    ],
+    "marca": "Volkswagen",
+    "modelo": "Amarok",
+    "versao": "Confort",
+    "ano": 2023,
+    "quilometragem": 50000,
+    "combustivel": "Diesel",
+    "cambio": null,
+    "tracao": "4x4 permanente",
+    "motor": null,
+    "preco": 180000,
+    "detalhes": [
+      "Toda revisada",
+      "4 pneus em bom estado",
+      "Revisões feitas na concessionária"
+    ],
+    "pendencias": [
+      "Câmbio e motorização não informados."
+    ],
+    "status": "selecionada",
+    "disponibilidadeConfirmada": false,
+    "fotos": [
+      {
+        "src": "assets/estoque/AC-011/01-1000.webp",
+        "pequena": "assets/estoque/AC-011/01-480.webp",
+        "telaCheia": "assets/estoque/AC-011/01-full.webp",
+        "alt": "Volkswagen Amarok 2023 — foto 1"
+      },
+      {
+        "src": "assets/estoque/AC-011/02-1000.webp",
+        "pequena": "assets/estoque/AC-011/02-480.webp",
+        "telaCheia": "assets/estoque/AC-011/02-full.webp",
+        "alt": "Volkswagen Amarok 2023 — foto 2"
+      },
+      {
+        "src": "assets/estoque/AC-011/03-1000.webp",
+        "pequena": "assets/estoque/AC-011/03-480.webp",
+        "telaCheia": "assets/estoque/AC-011/03-full.webp",
+        "alt": "Volkswagen Amarok 2023 — foto 3"
+      },
+      {
+        "src": "assets/estoque/AC-011/04-1000.webp",
+        "pequena": "assets/estoque/AC-011/04-480.webp",
+        "telaCheia": "assets/estoque/AC-011/04-full.webp",
+        "alt": "Volkswagen Amarok 2023 — foto 4"
+      },
+      {
+        "src": "assets/estoque/AC-011/05-1000.webp",
+        "pequena": "assets/estoque/AC-011/05-480.webp",
+        "telaCheia": "assets/estoque/AC-011/05-full.webp",
+        "alt": "Volkswagen Amarok 2023 — foto 5"
+      },
+      {
+        "src": "assets/estoque/AC-011/06-1000.webp",
+        "pequena": "assets/estoque/AC-011/06-480.webp",
+        "telaCheia": "assets/estoque/AC-011/06-full.webp",
+        "alt": "Volkswagen Amarok 2023 — foto 6"
+      },
+      {
+        "src": "assets/estoque/AC-011/07-1000.webp",
+        "pequena": "assets/estoque/AC-011/07-480.webp",
+        "telaCheia": "assets/estoque/AC-011/07-full.webp",
+        "alt": "Volkswagen Amarok 2023 — foto 7"
+      },
+      {
+        "src": "assets/estoque/AC-011/08-1000.webp",
+        "pequena": "assets/estoque/AC-011/08-480.webp",
+        "telaCheia": "assets/estoque/AC-011/08-full.webp",
+        "alt": "Volkswagen Amarok 2023 — foto 8"
+      },
+      {
+        "src": "assets/estoque/AC-011/09-1000.webp",
+        "pequena": "assets/estoque/AC-011/09-480.webp",
+        "telaCheia": "assets/estoque/AC-011/09-full.webp",
+        "alt": "Volkswagen Amarok 2023 — foto 9"
+      },
+      {
+        "src": "assets/estoque/AC-011/10-1000.webp",
+        "pequena": "assets/estoque/AC-011/10-480.webp",
+        "telaCheia": "assets/estoque/AC-011/10-full.webp",
+        "alt": "Volkswagen Amarok 2023 — foto 10"
+      }
+    ],
+    "fonte": "materiais/fotografias-reais/Vw amarok 2023 confort/informaçoes.txt"
+  }
+]

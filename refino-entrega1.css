@@ -1,0 +1,76 @@
+/* Entrega 1: curadoria de material existente. Não altera catálogo nem pessoas. */
+.video-cover{aspect-ratio:2/3;max-width:350px;border:1px solid #f4f2ec35;box-shadow:0 24px 64px #0004}
+.video-cover>img{width:100%;height:100%;object-fit:cover}
+.video-cover-light{background:linear-gradient(0deg,#040b13f0,transparent 38%)}
+.video-cover .play-symbol{top:auto;bottom:72px;transform:translateX(-50%);width:60px;height:60px;font-size:20px}
+.video-cover:hover .play-symbol{transform:translateX(-50%) scale(1.04)}
+.stock-invitation{min-height:max(760px,61vw);padding:110px 7vw;background:#080e12;isolation:isolate;align-items:center}
+.stock-invitation::after{inset:0;transform:none;width:auto;height:auto;background:linear-gradient(90deg,#080e12 3%,#080e12ef 23%,#080e1250 55%,transparent 75%),linear-gradient(0deg,#080e12,transparent 26%,transparent 85%,#080e12);z-index:0}
+.invitation-landscape{display:block;position:absolute;right:0;top:50%;width:64%;aspect-ratio:1192/941;transform:translateY(-50%);z-index:-1;mask-image:linear-gradient(transparent,#000 12%,#000 89%,transparent)}
+.invitation-landscape img{width:100%;height:100%;display:block;object-fit:cover;object-position:100% 50%}
+.invitation-landscape::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#080e12,transparent 22%);pointer-events:none}
+.invitation-copy{width:42%;max-width:570px}
+.invitation-copy h2{font-size:clamp(48px,4.2vw,76px);line-height:1.08;letter-spacing:-.055em;text-wrap:balance}
+.invitation-copy h2 br{display:none}
+.invitation-copy h2 em{color:#e8ce4b}
+.invitation-button{min-width:300px;min-height:64px;margin-top:38px;font-size:18px;padding:18px 24px}
+.contact-section{background:#e9e5dc;color:#14202a;border-top:3px solid #b8a15a;padding:100px 7vw 110px;gap:9%;grid-template-columns:1fr 1fr}
+.contact-intro h2{font-size:clamp(64px,7vw,110px);font-weight:900;line-height:.99;letter-spacing:-.065em;margin-bottom:38px}
+.contact-intro .button{background:#13232e;color:#f4f2ec;border-color:#13232e;font-size:17px;justify-content:space-between;min-width:300px}
+.contact-intro .button:hover{background:#274050}
+.contact-intro #contact-status{font-size:14px;color:#46535b;line-height:1.6}
+.contact-information{padding:8px 0 0 7%;border-left:1px solid #14202a30}
+.contact-information>h3{font-size:clamp(24px,2.3vw,34px);font-weight:600;letter-spacing:-.035em;max-width:370px}
+.contact-information>p{color:#46535b;font-size:18px;line-height:1.6;max-width:390px;margin-top:20px}
+.contact-information>.review-note{font-size:15px;color:#596169}
+.contact-information>.text-link{font-size:16px;border-color:#14202a50}
+.service-details{margin-top:38px}
+.service-details details{border-color:#14202a40;padding:22px 0}
+.service-details summary{font-size:18px;line-height:1.45}
+.service-details details>p{color:#46535b;font-size:16px;line-height:1.7}
+.service-details .text-link{font-size:16px;color:#14202a}
+@media (max-width:900px), (max-width:1024px) and (max-height:600px){
+ .store-stage{background:#040b13}
+ .store-copy{bottom:5svh;height:240px}
+ .store-step h3{font-size:clamp(30px,8.2vw,42px);line-height:1.08;margin-bottom:16px}
+ .store-step p{font-size:17px;line-height:1.55}
+ .store-poster{width:min(100%,calc((100svh - 366px)*.8))}
+ .store-poster img{object-fit:cover}
+ .advice-section{gap:34px;padding-bottom:72px}
+ .video-cover{width:min(100%,350px);max-width:350px;aspect-ratio:2/3}
+ .video-cover>img{object-fit:cover}
+ .stock-invitation{display:block;min-height:0;padding:68px 7vw calc(79vw - 30px);background:#080e12}
+ .stock-invitation::after{background:linear-gradient(0deg,#080e12,transparent 14%,transparent 47%,#080e12 72%)}
+ .invitation-copy{width:100%;max-width:620px}
+ .invitation-copy h2{font-size:clamp(39px,10.5vw,62px);line-height:1.08;letter-spacing:-.05em;text-wrap:balance}
+ .invitation-copy h2 em{display:inline}
+ .invitation-button{width:100%;min-width:0;margin-top:30px;min-height:60px;font-size:17px}
+ .invitation-landscape{top:auto;bottom:0;width:100%;transform:none;aspect-ratio:1192/941;mask-image:linear-gradient(transparent,#000 18%,#000 90%,transparent)}
+ .invitation-landscape::after{background:none}
+ .contact-section{padding:68px 7vw 72px;display:block}
+ .contact-intro h2{font-size:clamp(58px,15vw,88px);margin-bottom:30px}
+ .contact-intro .button{width:100%;min-width:0;font-size:16px;min-height:60px}
+ .contact-information{padding:36px 0 0;margin-top:40px;border-left:0;border-top:1px solid #14202a30}
+ .contact-information>h3{font-size:27px;max-width:330px}
+ .contact-information>p{font-size:17px}
+ .service-details{margin-top:30px}
+ .service-details summary{font-size:17px;min-height:30px}
+}
+@media (max-width:1024px) and (max-height:600px) and (orientation:landscape){
+ .store-copy{top:94px;bottom:auto;height:calc(100svh - 110px)}
+ .store-step h3{font-size:clamp(22px,2.8vw,26px);margin-bottom:14px}
+ .store-step p{font-size:15px;line-height:1.5}
+ .stock-invitation{min-height:620px;padding-bottom:68px}
+ .invitation-copy{width:52%}
+ .invitation-copy h2{font-size:40px}
+ .invitation-landscape{width:58%;bottom:15%}
+ .stock-invitation::after{background:linear-gradient(90deg,#080e12 25%,#080e1280 55%,transparent)}
+}
+@media (prefers-reduced-motion:reduce){
+ .stock-invitation .reveal{opacity:1;transform:none}
+ .store-copy{height:auto}
+}
+@media (prefers-reduced-motion:reduce) and (max-width:900px), (prefers-reduced-motion:reduce) and (max-width:1024px) and (max-height:600px){
+ .store-poster{width:100%;max-width:480px;aspect-ratio:4/5}
+ .store-copy{bottom:auto;height:auto}
+}

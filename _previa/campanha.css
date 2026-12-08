@@ -1,0 +1,141 @@
+
+:root { --paper: #faf2df; --amber: #efc760; }
+#entregas {
+  padding: 0;
+  isolation: isolate;
+  background: linear-gradient(105deg,#100e0c9c 0%,#100e0c35 44%,transparent 68%),
+              #392a1d url("estrada-desktop.webp") center top / cover no-repeat;
+}
+#entregas::before {
+  --emenda:clamp(58px,9vw,140px);
+  content:""; position:absolute; inset:0 0 auto; height:var(--emenda); z-index:-1;
+  background: url("../assets/hero-entrega2/desktop/f_160.webp") center calc(50% - (100svh - var(--emenda))/2) /
+    max(100vw,calc(100svh * 16 / 9)) auto no-repeat;
+  transform: scaleY(-1);
+  mask-image: linear-gradient(transparent,#000);
+}
+.campanha { max-width: 1440px; min-height:100svh; display: grid; grid-template-columns: minmax(0,.67fr) minmax(0,1.33fr); align-items:center; gap: clamp(24px,4vw,66px); padding: clamp(44px,6vw,96px) clamp(32px,6vw,100px); }
+.capitulo { display: flex; flex-direction: column; justify-content: center; padding: 30px 0; }
+.capitulo h1 { margin: 0; font-size: clamp(38px,5.6vw,90px); font-weight: 600; line-height: .90; color: var(--paper); letter-spacing: -.06em; }
+.capitulo h1 br { display: initial; }
+.capitulo em { color: var(--amber); font-style: normal; }
+.mural { width:100%; max-width: 940px; aspect-ratio: 1.79; display: grid; grid-template-columns:minmax(0,1.17fr) repeat(2,minmax(0,.49fr)); grid-template-rows:repeat(2,minmax(0,1fr)); gap: clamp(5px,.7vw,11px); }
+.foto { background: none; align-self: stretch; }
+.foto img { object-fit: cover; }
+.f17 { grid-area: 1/1/3/2; }
+.f20 { grid-area: 1/2/2/3; }
+.f21 { grid-area: 2/2/3/3; }
+.f22 { grid-area: 1/3/2/4; }
+.f23 { grid-area: 2/3/3/4; }
+.linha-diesel { display:none; }
+.foto { opacity:var(--entrada,1); transform:translateY(var(--subida,0px)); }
+@media (max-width:760px) {
+  .abertura { height: 100svh; }
+  #entregas { min-height:0; background: #231f16; }
+  #entregas::before { display:none; }
+  .campanha {
+    max-width: 490px; min-height:0; aspect-ratio:941/1672; display:block;
+    position:relative; isolation:isolate; padding:0;
+    background:
+      linear-gradient(155deg,#161a1055 0%,transparent 42%),
+      url("estrada-diesel-mobile-v2.webp") center top / 100% 100% no-repeat;
+  }
+  .campanha::before {
+    content:""; position:absolute; inset:0 0 auto; height:13%; z-index:-1;
+    background:url("relva-emenda.webp") center top / max(100vw,calc(100svh * 9 / 16)) auto no-repeat;
+    mask-image:linear-gradient(#000 0%,transparent 100%);
+  }
+  .historia { display: contents; }
+  .capitulo { position:absolute; top:5.5%; left:6%; z-index:1; padding:0; }
+  .capitulo h1 { font-size: clamp(31px,10.4vw,51px); text-shadow: 0 2px 15px #120e09eb; }
+  .mural { position:absolute; inset:0; width:100%; height:100%; aspect-ratio:auto; display:block; }
+  .linha-diesel { display:block; position:absolute; inset:0; width:100%; height:100%; overflow:visible; }
+  .mangueira { fill:none; stroke-linecap:round; stroke-linejoin:round; stroke-dasharray:1; stroke-dashoffset:var(--falta,0); }
+  .mangueira.sombra { stroke:#170d08a8; stroke-width:8; }
+  .mangueira.borracha { stroke:#2c221a; stroke-width:6; }
+  .mangueira.brilho { stroke:url(#brilho-diesel); stroke-width:1.35; }
+  .ponteira { opacity:var(--ponteira,1); }
+  .mural .foto { position:absolute; aspect-ratio:auto; }
+  .mural .foto img { height:auto; width:100%; border-radius: 5px; }
+  .mural .f17 { inset:25% auto auto 6%; width:39%; }
+  .mural .f20 { inset:37% 6% auto auto; width:34%; }
+  .mural .f21 { inset:49% auto auto 6%; width:33%; }
+  .mural .f22 { inset:61% 7% auto auto; width:36%; }
+  .mural .f23 { inset:73.5% auto auto 8%; width:29%; }
+}
+#entregas {position:relative;color:#faf2df;font-family:Bahnschrift,system-ui,sans-serif;}
+#entregas::before {display:none}
+#entregas .campanha {margin-inline:auto;}
+#entregas .foto {margin:0;min-width:0;}
+#entregas .foto img {display:block;width:100%;height:100%;}
+#entregas .mural {position:relative;}
+.cinema-ready #entregas + .store-journey {margin-top:0;}
+@media(max-width:760px){#entregas .mural,#entregas .mural .foto{position:absolute}#entregas .foto img{height:auto;border-radius:5px}}
+@media(max-width:760px) and (orientation:portrait){.cine.native-mobile:not(.frames-unavailable) .hero-shade{background:linear-gradient(180deg,#030912ae,#0309125c 18%,transparent 42%)}}
+@media(min-width:761px){#inicio.cine.native-mobile .hero-shade{background:linear-gradient(90deg,#02070bbd,#02070b55 32%,transparent 63%);mask-image:linear-gradient(#000 0%,#000 62%,transparent 98%)}#inicio.cine .stage{min-height:0}#inicio.cine .stage::after{display:none}}
+.emenda-desktop { display:none; }
+@media (min-width:761px) {
+  #entregas { background:#040b13; z-index:1; }
+  #entregas::before {
+    --sobreposicao:clamp(64px,11vh,115px);
+    display:block; position:absolute; inset:calc(-1 * var(--sobreposicao)) 0 auto; z-index:-1;
+    height:calc(var(--sobreposicao) + clamp(140px,34vh,330px)); transform:none; pointer-events:none;
+    background:url('estrada-desktop.webp') center top / 100% auto no-repeat;
+    mask-image:linear-gradient(to bottom,transparent,#0005 calc(var(--sobreposicao) * .34),
+      #000d calc(var(--sobreposicao) * .68),#000 var(--sobreposicao),
+      #000c calc(var(--sobreposicao) + 22%),#0005 76%,transparent);
+  }
+  #entregas .emenda-desktop {
+    display:block; position:absolute; inset-inline:0; width:100%; z-index:-1;
+    pointer-events:none; visibility:hidden;
+  }
+  #entregas .emenda-desktop.pintada { visibility:visible; }
+  #entregas .emenda-ceu {
+    --sobreposicao-ceu:clamp(52px,9vh,94px);
+    bottom:calc(-1 * var(--sobreposicao-ceu));
+    height:calc(clamp(155px,30vh,285px) + var(--sobreposicao-ceu));
+    mask-image:linear-gradient(to bottom,transparent,#0003 22%,#0009 50%,
+      #000 calc(100% - var(--sobreposicao-ceu)),#0009 calc(100% - var(--sobreposicao-ceu) * .48),transparent);
+  }
+  #loja .store-shade { background:linear-gradient(to top,#02060bf2,#02060ba6 26%,transparent 75%); }
+}
+
+@media (max-width:760px) and (orientation:portrait) {
+  #entregas { background:#040b13; z-index:1; }
+  #entregas .campanha { background:none; isolation:auto; }
+  #entregas .campanha::before { display:none; }
+  #entregas .emenda-estrada {
+    display:block; position:absolute; inset:-12% 0 auto; width:100%; height:53%;
+    pointer-events:none;
+  }
+  #entregas .capitulo h1 { text-shadow:0 2px 12px #040b13; }
+  #entregas .mangueira.sombra { stroke:#05080a9c; stroke-width:6; }
+  #entregas .mangueira.borracha { stroke:#252825; stroke-width:4; }
+  #entregas .mangueira.brilho { stroke:#d2be9148; stroke-width:.65; }
+  #entregas .ponteira { filter:saturate(.58) brightness(.82); }
+  #entregas .campanha { position:relative; z-index:1; }
+  #loja { background:#040b13; }
+  #loja.tour-chapters { height: calc(100dvh + 55svh); min-height: 0; }
+  #loja.tour-chapters .store-stage { position:sticky; top:0; height:100dvh; min-height:0; padding:0; }
+  #loja.tour-chapters :is(.store-poster,#store-canvas,.store-shade) { inset:0; width:100%; height:100%; }
+  #loja.tour-chapters .store-poster { inset:0!important; width:100%!important; height:100%!important; transform:none!important; opacity:1!important; overflow:hidden; }
+  #loja.tour-chapters .store-poster img { object-fit:cover; object-position:48% 58%; transform-origin:50% 68%; will-change:transform; }
+  #loja.tour-chapters #store-canvas { display:none!important; }
+  #loja.tour-chapters .store-editorial-photo { display:none; }
+  #loja.tour-chapters .store-shade {
+    display:block; pointer-events:none;
+    background:linear-gradient(to bottom,#040b13 8px,rgba(4,11,19,.82) 6%,
+      rgba(4,11,19,.38) 15%,rgba(4,11,19,.09) 23%,rgba(4,11,19,0) 30%),
+      linear-gradient(to top,rgba(4,11,19,.91),rgba(4,11,19,0) 55%);
+  }
+  #loja.tour-chapters .store-copy {
+    position:absolute; inset:auto var(--gutter) max(7vh,env(safe-area-inset-bottom)) ;
+    z-index:2; height:auto; min-height:11rem; padding:0;
+  }
+  #loja.tour-chapters .store-step { transition:opacity .38s ease,transform .55s cubic-bezier(.2,.7,.2,1),visibility .38s; }
+  #loja.tour-chapters .tour-scroll-cue { position:absolute;left:var(--gutter);right:var(--gutter);bottom:max(2.5svh,calc(env(safe-area-inset-bottom) + 10px));z-index:4;display:flex;align-items:center;gap:12px;margin:0;color:#f3eee1c9;font:600 9px/1.2 system-ui,sans-serif;letter-spacing:.15em; }
+  #loja.tour-chapters .tour-cue-track { display:block;width:64px;height:2px;background:#ffffff50;overflow:hidden; }
+  #loja.tour-chapters .tour-cue-track i { display:block;width:var(--tour-progress,25%);height:100%;background:#e8ce4b;transition:width .35s ease; }
+  #loja.tour-chapters .store-step h3 {font-size:clamp(2rem,9vw,3.5rem);margin-bottom:.65rem;}
+  #loja.tour-chapters .store-step p {line-height:1.45;}
+}

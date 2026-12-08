@@ -1,0 +1,36 @@
+{
+  "total": 160,
+  "startIndex": 1,
+  "padding": 3,
+  "duration": 8,
+  "source": "ram-video-02.mp4",
+  "sourceSha256": "3ce9a5962e7609768483e33a3fda3f435921c7cac183703576c0c89505c03560",
+  "acts": [
+    0,
+    0.25,
+    0.5,
+    0.8125,
+    1
+  ],
+  "variants": {
+    "desktop": {
+      "width": 1440,
+      "height": 810,
+      "fit": "cover",
+      "framing": [{"at":0,"x":0.5,"y":0.5},{"at":1,"x":0.5,"y":0.5}],
+      "verticalAnchor": 0.5,
+      "bytes": 30827432,
+      "pattern": "assets/ram-v2-frames/desktop/f_{index}.webp"
+    },
+    "mobile": {
+      "width": 1280,
+      "height": 720,
+      "fit": "subject",
+      "safeBounds": {"left":0.30,"right":1,"top":0,"bottom":1},
+      "framing": [{"at":0,"x":0.65,"y":0.5,"right":1},{"at":0.25,"x":0.65,"y":0.5,"right":1},{"at":0.5,"x":0.63,"y":0.5,"right":1},{"at":0.8125,"x":0.61,"y":0.5,"right":0.98},{"at":1,"x":0.59,"y":0.5,"right":0.96}],
+      "verticalAnchor": 0.72,
+      "bytes": 37048480,
+      "pattern": "assets/ram-mobile-hq/f_{index}.webp"
+    }
+  }
+}

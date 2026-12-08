@@ -1,0 +1,18 @@
+{
+  "total": 72,
+  "startIndex": 1,
+  "padding": 3,
+  "duration": 21.8,
+  "source": "materiais/referencias/IMG_9358.MOV",
+  "sourceSha256": "f08b3307742a058078418397971474a00544fefdd5c16f45dadce98c6ce48965",
+  "variants": {
+    "mobile": {
+      "width": 1080,
+      "height": 1350,
+      "fit": "editorial-portrait",
+      "pattern": "assets/refino-entrega1/store/f_{index}.webp",
+      "bytes": 12626724
+    }
+  },
+  "note": "Plano \u00fanico por instante. Recortes dirigidos e cont\u00ednuos; final restringido a 21.8s para priorizar loja/unidades."
+}
