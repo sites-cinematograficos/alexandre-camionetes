@@ -43,14 +43,13 @@
   }
 
   #entregas .mural {
-    position: relative;
-    /* O grid reserva uma coluna estreita para o texto; o mural precisa ocupar
-       a área visual livre à direita, em vez de herdar essa largura reduzida. */
-    width: min(48vw, 760px);
-    height: min(70vh, 700px);
+    /* Ancora a colagem ao palco inteiro, sem depender da largura da coluna do grid. */
+    position: absolute;
+    inset: 0 4% 0 45%;
+    width: auto;
+    height: auto;
     max-width: none;
     aspect-ratio: auto;
-    align-self: center;
     isolation: isolate;
   }
 
