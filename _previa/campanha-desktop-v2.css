@@ -1,5 +1,5 @@
 /* Segundo bloco editorial para desktop: a prova social se revela enquanto a cena permanece no scroll. */
-@media (min-width: 761px) and (prefers-reduced-motion: no-preference) {
+@media (min-width: 761px) {
   #entregas {
     min-height: 150svh;
     background:
