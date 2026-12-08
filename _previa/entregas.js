@@ -5,15 +5,17 @@
   const hose = document.querySelector('#trajeto-diesel');
   const nozzle = document.querySelector('.ponteira');
   const distance = hose.getTotalLength();
-  const gates = [[89,237],[310,305],[90,386],[298,474],[101,552]].map(([x,y]) => {
-    let closest = Infinity, fraction = 0;
-    for (let step=0; step<=240; step++) {
-      const point = hose.getPointAtLength(distance*step/240);
+  const targets = [[89,237],[310,305],[90,386],[298,474],[101,552]];
+  const closest = targets.map(() => ({error:Infinity,fraction:0}));
+  for (let step=0; step<=240; step++) {
+    const fraction = step/240;
+    const point = hose.getPointAtLength(distance*fraction);
+    targets.forEach(([x,y],index) => {
       const error = (point.x-x)**2+(point.y-y)**2;
-      if (error<closest) {closest=error;fraction=step/240;}
-    }
-    return fraction;
-  });
+      if (error<closest[index].error) closest[index] = {error,fraction};
+    });
+  }
+  const gates = closest.map(point => point.fraction);
   const clamp = value => Math.min(1,Math.max(0,value));
   function compose(){
     if (reduced) return;
