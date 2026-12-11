@@ -1,0 +1,76 @@
+#contato {
+  display: block;
+  padding: clamp(44px, 5.4vw, 80px) var(--gutter, 7vw);
+  background: radial-gradient(ellipse at 14% 0%, #f6f0e2, transparent 66%), #e9e5dc;
+  border-top: 1px solid #b8a15a;
+  scroll-margin-block-start: clamp(74px, 7vw, 105px);
+}
+
+#contato .contact-layout {
+  max-width: 1280px;
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(36px, 7vw, 110px);
+}
+
+#contato .contact-intro h2 {
+  margin: 0 0 23px;
+  font-size: clamp(2.65rem, 4.9vw, 5rem);
+  line-height: .99;
+  text-wrap: balance;
+}
+
+#contato .contact-cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 18px;
+}
+
+#contato .contact-intro .button {
+  min-width: 0;
+  width: auto;
+  min-height: 48px;
+  padding: 12px 22px;
+  font-size: 1rem;
+}
+
+#contato #contact-status {
+  margin: 0;
+}
+
+#contato .contact-services h3 {
+  margin: 0;
+  color: #544324;
+  font-size: .875rem;
+  font-weight: 700;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+
+#contato .service-details {
+  margin: 12px 0 0;
+}
+
+#contato .service-details details:last-child {
+  border-bottom: 1px solid #14202a30;
+}
+
+#contato .service-details summary {
+  padding-block: 13px;
+}
+
+#contato :is(button, summary):focus-visible {
+  outline: 2px solid #725b22;
+  outline-offset: 4px;
+}
+
+@media (max-width: 760px) {
+  #contato .contact-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+  #contato .contact-intro h2 { text-wrap: initial; }
+}

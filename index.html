@@ -20,6 +20,7 @@
   desktop.addEventListener('change', loadTear);
   loadTear();
 </script>
+<link rel="stylesheet" href="contato-editorial.css">
 </head>
 <body class="home-v4 revisao-editorial">
  <a class="skip" href="#loja">Pular a abertura</a>
@@ -101,7 +102,24 @@
    <button class="video-cover reveal" id="tiago-play" aria-label="Assistir ao vídeo do Tiago" aria-haspopup="dialog"><img id="tiago-cover" hidden alt="" loading="lazy"><span class="video-cover-light" aria-hidden="true"></span><span class="play-symbol" aria-hidden="true">▶</span><span class="play-label">Assistir ao vídeo</span></button>
   </section>
   <section class="stock-invitation" id="explorar" aria-labelledby="invitation-title"><picture class="invitation-landscape" aria-hidden="true"><img src="assets/ram-campanha/ram-chat.webp" alt="" width="1239" height="507" loading="lazy"></picture><div class="invitation-copy reveal"><h2 id="invitation-title">Encontre a camionete <br>que combina com <br><em>a sua história.</em></h2><a class="button invitation-button" href="estoque.html">Explorar camionetes <span aria-hidden="true">↗</span></a></div></section>
-  <section class="contact-section" id="contato" aria-labelledby="contact-title"><div class="contact-intro reveal"><h2 id="contact-title">Vamos <br>conversar.</h2><button class="button contact-action" data-assunto="Olá! Conheci a Alexandre Camionetes pelo site e quero conversar sobre a minha próxima camionete.">Falar no WhatsApp ↗</button><p id="contact-status">WhatsApp oficial: +55 (53) 3312-4707.</p></div><div class="contact-information reveal"><h3>Visite nossa loja</h3><p><strong>Endereço</strong><br>Avenida Santa Tecla, nº 1290<br>Bairro Getúlio Vargas<br>Bagé – RS</p><p><strong>Horário de funcionamento</strong><br>Segunda a sexta, das 9h às 12h e das 14h às 19h<br>Sábados, das 8h30 às 12h</p><a class="text-link" href="#loja">Voltar à loja ↑</a><div class="service-details"><details><summary>Avaliação de usados na troca</summary><p>Seu usado pode fazer parte da negociação. Modelo, ano, quilometragem e fotos ajudam a iniciar a avaliação, sujeita à análise do veículo.</p><button class="text-link contact-action" data-assunto="Quero conversar sobre a avaliação do meu usado na troca.">Conversar sobre a troca ↗</button></details><details><summary>Alternativas de financiamento</summary><p>Consulte as alternativas disponíveis. Condições sujeitas à análise de crédito e à instituição financeira.</p><button class="text-link contact-action" data-assunto="Quero consultar alternativas de financiamento para uma camionete.">Consultar alternativas ↗</button></details></div></div></section>
+  <section class="contact-section" id="contato" aria-labelledby="contact-title">
+    <div class="contact-layout">
+      <div class="contact-intro reveal">
+        <h2 id="contact-title">Vamos conversar.</h2>
+        <div class="contact-cta">
+          <button class="button contact-action" data-assunto="Olá! Conheci a Alexandre Camionetes pelo site e quero conversar sobre a minha próxima camionete.">Falar no WhatsApp</button>
+          <p id="contact-status">WhatsApp oficial: +55 (53) 3312-4707.</p>
+        </div>
+      </div>
+      <div class="contact-services reveal">
+        <h3>Troca e financiamento</h3>
+        <div class="service-details">
+          <details><summary>Avaliação de usados na troca</summary><p>Seu usado pode fazer parte da negociação. Modelo, ano, quilometragem e fotos ajudam a iniciar a avaliação, sujeita à análise do veículo.</p><button class="text-link contact-action" data-assunto="Quero conversar sobre a avaliação do meu usado na troca.">Conversar sobre a troca</button></details>
+          <details><summary>Alternativas de financiamento</summary><p>Consulte as alternativas disponíveis. Condições sujeitas à análise de crédito e à instituição financeira.</p><button class="text-link contact-action" data-assunto="Quero consultar alternativas de financiamento para uma camionete.">Consultar alternativas</button></details>
+        </div>
+      </div>
+    </div>
+  </section>
  </main>
  <footer class="cinema-footer" aria-label="Informações da Alexandre Camionetes">
  <div class="footer-main">
