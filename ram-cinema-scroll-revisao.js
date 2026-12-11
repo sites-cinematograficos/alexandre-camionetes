@@ -1,10 +1,13 @@
 ﻿/* Cinematografia v4. Sem captura da roda do mouse ou bibliotecas de rolagem. */
-(() => {
+(async () => {
  'use strict';
  const cfg=window.SITE_CONFIG||{};
  const reduced=matchMedia('(prefers-reduced-motion: reduce)');
  const mobile=matchMedia('(max-width:900px), (max-width:1024px) and (max-height:600px)');
  const fine=matchMedia('(hover:hover) and (pointer:fine)');
+ if(mobile.matches&&fine.matches&&!reduced.matches&&!navigator.connection?.saveData){
+  try{await import('./ram-film-chapters.js');}catch(error){console.warn('Capítulos do hero indisponíveis; usando rolagem nativa.',error);}
+ }
  const clamp=(value,min=0,max=1)=>Math.max(min,Math.min(max,value));
  const smooth=(a,b,value)=>{const t=clamp((value-a)/(b-a));return t*t*(3-2*t);};
  const frameAt=(p,count=144)=>count>0?Math.round(clamp(p)*(count-1)):0;
@@ -17,8 +20,8 @@
  let posterFallback=false;
  let raf=0,heroProgress=0,storeProgress=0,lastUpdate=0;
  const nativeHero=()=>mobile.matches&&hero.classList.contains('native-mobile');
- const chapterActive=()=>mobile.matches&&!reduced.matches&&!saveData&&Boolean(window.ramMobileRuntime);
- const filmClock=window.createRamChapterController(hero,chapterActive,schedule);
+ const chapterActive=()=>mobile.matches&&fine.matches&&!reduced.matches&&!saveData&&Boolean(window.ramMobileRuntime&&window.createRamChapterController);
+ const filmClock=window.createRamChapterController?.(hero,chapterActive,schedule);
  const filmActive=chapterActive;
  const editorialStore=()=>mobile.matches&&store.classList.contains('editorial-mobile');
  const saveData=Boolean(navigator.connection?.saveData);
@@ -436,7 +439,7 @@
   hero.style.setProperty('--progress',heroProgress.toFixed(5));hero.style.setProperty('--light',smooth(.06,.75,heroProgress).toFixed(5));hero.style.setProperty('--bridge','0');
   const videoProgress=clamp(heroProgress/.94);
   let filmPending=false;
-  if(filmActive()){
+  if(filmActive()&&filmClock){
    const film=filmClock.advance(dt,opening);
    filmPending=film.pending&&!hero.classList.contains('frames-unavailable');
 
