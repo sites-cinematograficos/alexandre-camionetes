@@ -1,4 +1,4 @@
-﻿/* Cinematografia v4. Sem captura da roda do mouse ou bibliotecas de rolagem. */
+/* Cinematografia v4. Sem captura da roda do mouse ou bibliotecas de rolagem. */
 (async () => {
  'use strict';
  const cfg=window.SITE_CONFIG||{};
@@ -78,7 +78,7 @@
    this.section.dataset.frameState='fetching-manifest';
    const generation=this.generation;
    try{
-    const response=await fetch(this.url);if(!response.ok)throw Error('manifest');const manifest=await response.json();
+    const response=await fetch(this.desktopHero?(cfg.heroFramesManifestoDesktopScroll||this.url):this.url);if(!response.ok)throw Error('manifest');const manifest=await response.json();
     if(generation!==this.generation)return;
     const layered=manifest.kind==='layered-still',item=manifest.variants?.[this.variant];
     if(!Number.isInteger(manifest.total)||manifest.total<(layered?1:2)||!Number.isInteger(manifest.startIndex)||!Number.isInteger(manifest.padding))throw Error('frames');
@@ -90,6 +90,7 @@
     this.manifest=manifest;this.section.classList.remove('frames-unavailable');this.section.classList.add('frames-ready');this.target=frameAt(this.progress,manifest.total);this.resize();this.loadPreview();this.pump();schedule();
    }catch(error){if(generation!==this.generation)return;this.section.dataset.framesFailure=error.message;this.section.dataset.frameState='fallback';this.section.classList.remove('frames-ready');this.section.classList.add('frames-unavailable');this.initialized=false;if(status&&this.section===store)status.textContent='As imagens em movimento não estão disponíveis. A fotografia da loja permanece visível.';schedule();}
   }
+  get desktopHero(){return this.section===hero&&this.variant==='desktop'&&!mobile.matches;}
   get native(){return this.section===hero&&(nativeHero()||filmActive());}
   loadPreview(){
    const url=this.manifest?.variants[this.variant]?.preview;
@@ -106,7 +107,7 @@
   urlFor(index){const variant=this.manifest.variants[this.variant];if(this.layered)return variant.image;const p=index/(this.manifest.total-1),overview=variant.overview;if(overview&&(p<.22||p>=.82))return overview.pattern.replace('{index}',String(Math.round(p*(overview.total-1))+1).padStart(3,'0'));return variant.pattern.replace('{index}',String(index+this.manifest.startIndex).padStart(this.manifest.padding,'0'));}
   request(index){
    if(!this.manifest||!this.near||reduced.matches)return;
-   const budget=saveData?1:this.native?(this.section===hero&&filmActive()&&mobile.matches?4:filmActive()?7:4):mobile.matches?2:3;
+   const budget=saveData?1:this.desktopHero?6:this.native?(this.section===hero&&filmActive()&&mobile.matches?4:filmActive()?7:4):mobile.matches?2:3;
    if(this.active>=budget||this.cache.has(index)||this.pending.has(index)||this.failed.has(index))return;
    const generation=this.generation;this.active++;this.pending.add(index);
    const runtime=this.section===hero&&filmActive()&&mobile.matches?window.ramMobileRuntime:null;
@@ -117,11 +118,11 @@
     if(generation!==this.generation)return;
     this.section.dataset.frameState='image-ready';
     this.active--;this.pending.delete(index);this.cache.set(index,image);
-   const limit=mobile.matches?(this.manifest.variants[this.variant].cacheFrames||(this.section===hero?8:6)):this.section===hero?12:26;
+   const limit=mobile.matches?(this.manifest.variants[this.variant].cacheFrames||(this.section===hero?8:6)):26;
     if(runtime)runtime.trim(this);
-    else if(this.cache.size>limit){const far=[...this.cache.keys()].filter(key=>this.section!==hero||(key!==0&&key!==this.manifest.total-1)).sort((a,b)=>Math.abs(b-this.target)-Math.abs(a-this.target));while(this.cache.size>limit&&far.length)this.cache.delete(far.shift());}
+    else if(this.cache.size>limit){const far=[...this.cache.keys()].filter(key=>this.section!==hero||(key!==0&&(!this.desktopHero||key!==this.drawn)&&key!==this.manifest.total-1)).sort((a,b)=>Math.abs(b-this.target)-Math.abs(a-this.target));while(this.cache.size>limit&&far.length)this.cache.delete(far.shift());}
     runtime?.record?.('load-ready',{frame:index,ms:performance.now()-started,...runtime.snap(this)});
-    if(!this.native)this.draw();
+    if(!this.native&&!this.desktopHero)this.draw();
     this.pump();schedule();
    };
    const failed=()=>{
@@ -134,15 +135,27 @@
    };
    image.fetchPriority=index===this.target||index===this.desired?'high':'low';
    if(runtime){runtime.load(image,this.urlFor(index),ready,failed);return;}
-   if(!this.native){image.onload=ready;image.onerror=failed;}
+   const decodeBeforePaint=this.native||this.desktopHero;
+   if(!decodeBeforePaint){image.onload=ready;image.onerror=failed;}
    image.src=this.urlFor(index);
-   if(this.native)image.decode().then(ready,failed);
+   if(decodeBeforePaint)image.decode().then(ready,failed);
   }
   pump(){
    if(!this.manifest||!this.near||reduced.matches)return;
    const connection=navigator.connection?.effectiveType||'';
    const step=this.section===store&&tourActive()?1:saveData||connection.includes('2g')?3:connection==='3g'?2:1,total=this.manifest.total;const desired=Math.min(total-1,Math.round(this.target/step)*step);
    this.request(desired);
+   if(this.desktopHero){
+    const aim=this.desired??desired;
+    const direction=Math.sign(aim-desired)||this.direction||1;
+    this.request(aim);
+    for(let distance=step;distance<=6*step;distance+=step){
+     this.request(clamp(desired+direction*distance,0,total-1));
+     this.request(clamp(aim+direction*distance,0,total-1));
+     if(distance<=2*step)this.request(clamp(desired-direction*distance,0,total-1));
+    }
+    return;
+   }
    if(this.section===hero&&filmActive()&&mobile.matches){window.ramMobileRuntime.pump(this);return;}
    if(this.native&&filmActive()){
     const direction=Math.sign((this.desired??desired)-desired)||this.direction||1;
@@ -169,7 +182,7 @@
    if(!this.canvas)return;
    const rect=this.canvas.getBoundingClientRect(),variant=this.manifest?.variants?.[this.variant];
    const usefulDpr=mobile.matches&&this.section===hero&&variant?.fit==='native-portrait'?Math.min(variant.width/Math.max(1,rect.width),variant.height/Math.max(1,rect.height)):3;
-   const dpr=mobile.matches?Math.min(devicePixelRatio||1,3,usefulDpr,Math.sqrt(2000000/Math.max(1,rect.width*rect.height))):Math.min(devicePixelRatio||1,2,this.section===hero?1920/Math.max(1,rect.width):2);
+   const dpr=mobile.matches?Math.min(devicePixelRatio||1,3,usefulDpr,Math.sqrt(2000000/Math.max(1,rect.width*rect.height))):Math.min(devicePixelRatio||1,2,this.section===hero?(variant?.width||1920)/Math.max(1,rect.width):2);
    const width=Math.round(rect.width*dpr),height=Math.round(rect.height*dpr);
    const renderAspect=rect.width/Math.max(1,rect.height);
    const geometryChanged=this.renderAspect!==renderAspect;
@@ -303,7 +316,7 @@
    }
    if(!this.ctx||!this.cache.size||reduced.matches||!this.canvas.width||!this.canvas.height)return;
    const closest=[...this.cache.keys()].reduce((best,key)=>Math.abs(key-this.target)<Math.abs(best-this.target)?key:best);
-   if(this.section===hero&&this.drawn>=0&&Math.abs(closest-this.target)>3&&Math.abs(this.drawn-this.target)>3)return;
+   if(this.section===hero&&!this.desktopHero&&this.drawn>=0&&Math.abs(closest-this.target)>3&&Math.abs(this.drawn-this.target)>3)return;
    if(this.layered){if(closest===this.drawn&&this.lastLayerProgress===this.progress)return;this.drawLayeredHero(this.cache.get(closest));this.lastLayerProgress=this.progress;this.drawn=closest;this.paintTarget.classList.add(this.paintClass);return;}
    if(closest===this.drawn)return;
    const image=this.cache.get(closest),{width,height}=this.canvas;
@@ -433,7 +446,7 @@
    const timeConstant=57-24*smooth(.035,.21,Math.abs(error));
    const response=1-Math.exp(-dt/timeConstant);
    heroProgress+=error*response;
-  }else heroProgress+=(hp-heroProgress)*.24;
+  }else heroProgress+=(hp-heroProgress)*(mobile.matches?.24:1-Math.exp(-dt/43));
   storeProgress+=(sp-storeProgress)*.3;
   if(Math.abs(hp-heroProgress)<.001)heroProgress=hp;if(Math.abs(sp-storeProgress)<.001)storeProgress=sp;
   hero.style.setProperty('--progress',heroProgress.toFixed(5));hero.style.setProperty('--light',smooth(.06,.75,heroProgress).toFixed(5));hero.style.setProperty('--bridge','0');
