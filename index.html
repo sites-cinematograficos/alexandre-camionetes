@@ -8,7 +8,19 @@
  <link rel="icon" href="assets/logo.webp"><link rel="stylesheet" href="home.css?v=6">
  <script src="config.js?v=native-mobile-2" defer></script><script src="ram-mobile-runtime.js" defer></script><script src="ram-film-chapters.js" defer></script><script src="ram-cinema-scroll-revisao.js" defer></script>
  <script src="app.js?v=5" defer></script><script src="_previa/home.js" defer></script>
-<link rel="stylesheet" href="editorial-v5.css?v=9"><link rel="stylesheet" href="ram-hero.css?v=2"><link rel="stylesheet" href="mobile-cinema.css?v=2"><link rel="stylesheet" href="mobile-campaign.css?v=2"><link rel="stylesheet" href="refino-entrega1.css?v=1"><link rel="stylesheet" href="hero-entrega2.css?v=2"><link rel="stylesheet" href="hero-mobile-native.css?v=3"><link rel="stylesheet" href="ram-campanha.css?v=3"><link rel="stylesheet" href="_previa/campanha.css"><script src="_previa/entregas.js" defer></script><link rel="stylesheet" href="revisao-cabecalho.css"><script src="revisao-cabecalho.js" defer></script><link rel="stylesheet" href="revisao-rolagem-loja.css"></head>
+<link rel="stylesheet" href="editorial-v5.css?v=9"><link rel="stylesheet" href="ram-hero.css?v=2"><link rel="stylesheet" href="mobile-cinema.css?v=2"><link rel="stylesheet" href="mobile-campaign.css?v=2"><link rel="stylesheet" href="refino-entrega1.css?v=1"><link rel="stylesheet" href="hero-entrega2.css?v=2"><link rel="stylesheet" href="hero-mobile-native.css?v=3"><link rel="stylesheet" href="ram-campanha.css?v=3"><link rel="stylesheet" href="_previa/campanha.css"><script src="_previa/entregas.js" defer></script><link rel="stylesheet" href="revisao-cabecalho.css"><script src="revisao-cabecalho.js" defer></script><link rel="stylesheet" href="revisao-rolagem-loja.css"> <link rel="stylesheet" href="footer-cinematic.css?v=1">
+<link rel="stylesheet" href="tear-entregas.css?v=3" media="(min-width: 1025px)">
+<script type="module">
+  const desktop = matchMedia('(min-width: 1025px) and (prefers-reduced-motion: no-preference)');
+  function loadTear() {
+    if (!desktop.matches) return;
+    desktop.removeEventListener('change', loadTear);
+    import('./tear-entregas.js?v=2').catch(error => console.warn('Mural WebGL indisponível:', error));
+  }
+  desktop.addEventListener('change', loadTear);
+  loadTear();
+</script>
+</head>
 <body class="home-v4 revisao-editorial">
  <a class="skip" href="#loja">Pular a abertura</a>
  <header class="site-header">
@@ -61,11 +73,11 @@
             <path d="m13-4 6-4 6-.5" fill="none" stroke="#ffe091" stroke-width="1.3" stroke-linecap="round"/>
           </g>
         </svg>
-        <figure class="foto f17"><img src="entregas-fotos/otimizadas/entrega-17.jpg" width="571" height="585" loading="lazy" decoding="async" fetchpriority="low" alt="Três pessoas junto à camionete escura, na fachada da loja"></figure>
-        <figure class="foto f20"><img src="entregas-fotos/otimizadas/entrega-20.jpg" width="420" height="482" loading="lazy" decoding="async" fetchpriority="low" alt="Entrega das chaves diante de uma camionete prateada"></figure>
-        <figure class="foto f21"><img src="entregas-fotos/otimizadas/entrega-21.jpg" width="420" height="516" loading="lazy" decoding="async" fetchpriority="low" alt="Grupo junto a uma camionete em área aberta"></figure>
-        <figure class="foto f22"><img src="entregas-fotos/otimizadas/entrega-22.jpg" width="420" height="519" loading="lazy" decoding="async" fetchpriority="low" alt="Duas pessoas com as chaves de uma camionete escura"></figure>
-        <figure class="foto f23"><img src="entregas-fotos/otimizadas/entrega-23.jpg" width="420" height="521" loading="lazy" decoding="async" fetchpriority="low" alt="Entrega de uma camionete branca em frente ao letreiro da loja"></figure>
+        <figure class="foto f17"><img src="entregas-fotos/otimizadas/entrega-17.jpg" data-tear-src="entregas-fotos/entrega 17.png" width="571" height="585" loading="lazy" decoding="async" fetchpriority="low" alt="Três pessoas junto à camionete escura, na fachada da loja"></figure>
+        <figure class="foto f20"><img src="entregas-fotos/otimizadas/entrega-20.jpg" data-tear-src="entregas-fotos/entrega 20.png" width="420" height="482" loading="lazy" decoding="async" fetchpriority="low" alt="Entrega das chaves diante de uma camionete prateada"></figure>
+        <figure class="foto f21"><img src="entregas-fotos/otimizadas/entrega-21.jpg" data-tear-src="entregas-fotos/entrega 21.png" width="420" height="516" loading="lazy" decoding="async" fetchpriority="low" alt="Grupo junto a uma camionete em área aberta"></figure>
+        <figure class="foto f22"><img src="entregas-fotos/otimizadas/entrega-22.jpg" data-tear-src="entregas-fotos/entrega 22.png" width="420" height="519" loading="lazy" decoding="async" fetchpriority="low" alt="Duas pessoas com as chaves de uma camionete escura"></figure>
+        <figure class="foto f23"><img src="entregas-fotos/otimizadas/entrega-23.jpg" data-tear-src="entregas-fotos/entrega 23.png" width="420" height="521" loading="lazy" decoding="async" fetchpriority="low" alt="Entrega de uma camionete branca em frente ao letreiro da loja"></figure>
       </div>
     </div>
   </section>
@@ -91,7 +103,29 @@
   <section class="stock-invitation" id="explorar" aria-labelledby="invitation-title"><picture class="invitation-landscape" aria-hidden="true"><img src="assets/ram-campanha/ram-chat.webp" alt="" width="1239" height="507" loading="lazy"></picture><div class="invitation-copy reveal"><h2 id="invitation-title">Encontre a camionete <br>que combina com <br><em>a sua história.</em></h2><a class="button invitation-button" href="estoque.html">Explorar camionetes <span aria-hidden="true">↗</span></a></div></section>
   <section class="contact-section" id="contato" aria-labelledby="contact-title"><div class="contact-intro reveal"><h2 id="contact-title">Vamos <br>conversar.</h2><button class="button contact-action" data-assunto="Olá! Conheci a Alexandre Camionetes pelo site e quero conversar sobre a minha próxima camionete.">Falar no WhatsApp ↗</button><p id="contact-status">WhatsApp oficial: +55 (53) 3312-4707.</p></div><div class="contact-information reveal"><h3>Visite nossa loja</h3><p><strong>Endereço</strong><br>Avenida Santa Tecla, nº 1290<br>Bairro Getúlio Vargas<br>Bagé – RS</p><p><strong>Horário de funcionamento</strong><br>Segunda a sexta, das 9h às 12h e das 14h às 19h<br>Sábados, das 8h30 às 12h</p><a class="text-link" href="#loja">Voltar à loja ↑</a><div class="service-details"><details><summary>Avaliação de usados na troca</summary><p>Seu usado pode fazer parte da negociação. Modelo, ano, quilometragem e fotos ajudam a iniciar a avaliação, sujeita à análise do veículo.</p><button class="text-link contact-action" data-assunto="Quero conversar sobre a avaliação do meu usado na troca.">Conversar sobre a troca ↗</button></details><details><summary>Alternativas de financiamento</summary><p>Consulte as alternativas disponíveis. Condições sujeitas à análise de crédito e à instituição financeira.</p><button class="text-link contact-action" data-assunto="Quero consultar alternativas de financiamento para uma camionete.">Consultar alternativas ↗</button></details></div></div></section>
  </main>
- <footer><a class="brand" href="#inicio" aria-label="Alexandre Camionetes, início"><img class="brand-file" hidden alt="Alexandre Camionetes"><span class="brand-type"><strong>ALEXANDRE</strong><span>CAMIONETES</span></span></a><p>Bagé · Rio Grande do Sul</p><p>© <span id="year">2026</span> Alexandre Camionetes</p></footer>
+ <footer class="cinema-footer" aria-label="Informações da Alexandre Camionetes">
+ <div class="footer-main">
+  <div class="footer-brand-block">
+   <a class="footer-wordmark" href="#inicio" aria-label="Alexandre Camionetes, voltar ao início"><strong>ALEXANDRE</strong><span>CAMIONETES</span></a>
+   <p class="footer-brand-note">Uma boa escolha começa com uma boa conversa.</p>
+  </div>
+  <section class="footer-location" aria-labelledby="footer-location-title">
+   <p class="footer-kicker">VISITE A LOJA</p>
+   <h2 id="footer-location-title">Nos vemos em <em>Bagé.</em></h2>
+   <a class="footer-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida%20Santa%20Tecla%2C%201290%2C%20Bag%C3%A9%2C%20RS" target="_blank" rel="noopener noreferrer" aria-label="Abrir endereço da Alexandre Camionetes no Google Maps">
+    <svg class="footer-pin" viewBox="0 0 28 36" fill="none" aria-hidden="true"><path d="M14 34S2.5 21.5 2.5 13.5a11.5 11.5 0 1 1 23 0C25.5 21.5 14 34 14 34Z" stroke="currentColor" stroke-width="1.6"/><circle cx="14" cy="13.5" r="4" stroke="currentColor" stroke-width="1.6"/></svg>
+    <span class="footer-address"><strong>Avenida Santa Tecla, 1290</strong><small>Bairro Getúlio Vargas · Bagé, RS</small><small class="footer-map-label">Abrir no Google Maps</small></span>
+    <span class="footer-map-arrow" aria-hidden="true">↗</span>
+   </a>
+  </section>
+  <section class="footer-contact-block" aria-label="Contato e horário de atendimento">
+   <p class="footer-kicker">VAMOS CONVERSAR</p>
+   <a class="footer-whatsapp" href="https://wa.me/555333124707" target="_blank" rel="noopener noreferrer">WhatsApp <span aria-hidden="true">↗</span></a>
+   <p class="footer-hours"><strong>Horário de atendimento</strong>Segunda a sexta<br>9h–12h · 14h–19h<br><br>Sábado<br>8h30–12h</p>
+  </section>
+ </div>
+ <div class="footer-bottom"><span>© <span id="year">2026</span> Alexandre Camionetes</span><span>Bagé · RS</span><a class="footer-back" href="#inicio">Voltar ao início ↑</a></div>
+</footer>
 <dialog id="gallery"><div class="dialog-head"><h2 id="gallery-title">Galeria</h2><button class="icon" id="gallery-close" aria-label="Fechar galeria">×</button></div><img id="gallery-image" alt=""><div class="gallery-controls"><button class="icon" id="gallery-prev" aria-label="Foto anterior">←</button><span id="gallery-counter" aria-live="polite"></span><button class="icon" id="gallery-next" aria-label="Próxima foto">→</button></div><div id="gallery-thumbs"></div><button class="button gallery-contact" id="gallery-contact">Conversar sobre esta unidade ↗</button><p class="gallery-help">Setas do teclado para navegar. Esc para fechar.</p></dialog>
 <dialog id="contact-dialog"><div class="dialog-head"><h2>Vamos conversar</h2><button class="icon" id="contact-close" aria-label="Fechar contato">×</button></div><p>Se não conseguir abrir o WhatsApp, copie sua mensagem e entre em contato pelo número +55 (53) 3312-4707.</p><label for="contact-message">Sua mensagem</label><textarea id="contact-message" readonly rows="5"></textarea><button class="button" id="copy-message">Copiar mensagem</button><p id="copy-status" role="status"></p></dialog>
  <dialog id="tiago-dialog" class="tiago-dialog" aria-labelledby="tiago-dialog-title"><div class="dialog-head"><h2 id="tiago-dialog-title">Uma conversa com Tiago</h2><button class="icon" id="tiago-close" aria-label="Fechar vídeo">×</button></div><p id="tiago-pending">O vídeo do Tiago ainda não foi recebido. Este espaço está reservado para o material real.</p><video id="tiago-video" controls playsinline preload="none" hidden></video></dialog>

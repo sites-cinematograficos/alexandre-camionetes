@@ -1,0 +1,67 @@
+.tear-entregas { display: none; }
+@media (min-width: 1025px) and (prefers-reduced-motion: no-preference) {
+  #entregas .mural.tear-entregas-ativo > .foto,
+  #entregas .mural.tear-entregas-ativo > .linha-diesel {
+    opacity: 0;
+    pointer-events: none;
+  }
+  #entregas .tear-entregas {
+    position: absolute;
+    inset: 0;
+    display: block;
+    cursor: grab;
+    touch-action: pan-y;
+    user-select: none;
+  }
+  #entregas .tear-entregas:active { cursor: grabbing; }
+  #entregas .tear-entregas canvas { display: block; width: 100%; height: 100%; }
+  #entregas .tear-entregas span {
+    position: absolute;
+    inset: auto 0 0;
+    text-align: center;
+    color: #e9dcc6;
+    font-size: .875rem;
+    pointer-events: none;
+  }
+}
+
+@media (min-width: 1025px) {
+  #entregas .campanha {
+    max-width: 1720px;
+    min-height: max(100svh, 760px);
+    grid-template-columns: minmax(0, 1fr);
+    align-content: center;
+    gap: clamp(20px, 2.6vw, 44px);
+    padding: clamp(58px, 6vw, 110px) clamp(28px, 4vw, 76px);
+  }
+  #entregas .capitulo {
+    padding: 0;
+    text-align: center;
+  }
+  #entregas .capitulo h1 {
+    font-size: clamp(52px, 6vw, 96px);
+    line-height: 1;
+  }
+  #entregas .capitulo h1 br { display: none; }
+  #entregas .capitulo h1 em { margin-inline-end: .18em; }
+  #entregas .mural {
+    max-width: none;
+    aspect-ratio: auto;
+    height: clamp(440px, 39vw, 560px);
+  }
+}
+
+@media (min-width: 1025px) {
+  #entregas {
+    background: #20160f;
+  }
+  #entregas::before {
+    --emenda-entregas: clamp(90px, 15svh, 160px);
+    inset: calc(-1 * var(--emenda-entregas)) 0 0;
+    height: auto;
+    background:
+      linear-gradient(to bottom, #21150d00, #21150d80 31%, #20160fc4 72%, #17110c 100%),
+      url("_previa/estrada-desktop.webp") center top / cover no-repeat;
+    mask-image: linear-gradient(to bottom, transparent, #000 var(--emenda-entregas));
+  }
+}
