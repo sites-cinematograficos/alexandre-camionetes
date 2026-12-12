@@ -1,0 +1,56 @@
+@media (max-width: 760px) and (orientation: portrait) {
+  #entregas,
+  #loja {
+    --emenda-hero: clamp(72px, 12svh, 116px);
+    --altura-estrada: calc(min(100vw, 490px) * 1672 / 941 + var(--emenda-hero));
+    --tamanho-estrada: max(100vw, calc(var(--altura-estrada) * 941 / 1672)) auto;
+    --imagem-estrada: url("_previa/estrada-diesel-mobile-v2.webp");
+    --sombra-estrada: #2117072e;
+  }
+
+  #entregas { background: #3b2816; }
+
+  #entregas::before {
+    content: "";
+    display: block;
+    position: absolute;
+    inset: calc(-1 * var(--emenda-hero)) 0 0;
+    height: auto;
+    z-index: -1;
+    transform: none;
+    pointer-events: none;
+    background:
+      linear-gradient(to bottom, #21170712, #21170763 26%, #21170712 61%, var(--sombra-estrada) 90%),
+      var(--imagem-estrada) center top / var(--tamanho-estrada) no-repeat;
+    mask-image: linear-gradient(to bottom, transparent, #000 var(--emenda-hero));
+  }
+
+  #entregas .emenda-estrada { display: none; }
+  #entregas .capitulo h1 { text-shadow: 0 2px 15px #120e09eb; }
+
+  #loja {
+    position: relative;
+    isolation: isolate;
+  }
+
+  #loja::before {
+    content: "";
+    position: absolute;
+    inset: -2px 0 auto;
+    height: clamp(144px, 20svh, 184px);
+    z-index: 5;
+    pointer-events: none;
+    background:
+      linear-gradient(var(--sombra-estrada), var(--sombra-estrada)),
+      var(--imagem-estrada) center bottom / var(--tamanho-estrada) no-repeat;
+    transform: scaleY(-1);
+    mask-image: linear-gradient(to bottom, transparent, #0004 32%, #000c 67%, #000 91%);
+  }
+
+  #loja .store-poster img { object-position: center top; }
+
+  #loja.tour-chapters .store-stage::after { display: none; }
+  #loja.tour-chapters .store-shade {
+    background: linear-gradient(to top, #040b13e8, #040b1300 55%);
+  }
+}
