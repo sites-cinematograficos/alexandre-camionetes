@@ -9,7 +9,11 @@
  if(cfg.modoRevisao!==true&&!localFile(cfg.tiagoVideo))document.querySelector('#tiago-play').hidden=true;
  if(localFile(cfg.logoArquivo))document.querySelectorAll('.brand').forEach(brand=>{
   const image=brand.querySelector('.brand-file');if(!image)return;
-  image.onload=()=>{image.hidden=false;brand.querySelector('.brand-type').hidden=true;};image.src=cfg.logoArquivo;
+  const type=brand.querySelector('.brand-type');
+  image.onerror=()=>{image.hidden=true;if(type)type.hidden=false;};
+  if(image.getAttribute('src')!==cfg.logoArquivo)image.src=cfg.logoArquivo;
+  image.hidden=false;
+  if(type)type.hidden=true;
  });
  const setCover=()=>{if(localFile(coverFile())){const cover=document.querySelector('#tiago-cover');cover.hidden=false;cover.onerror=()=>cover.hidden=true;cover.onload=()=>cover.hidden=false;cover.src=coverFile();}};
  setCover();mobileCinema.addEventListener('change',setCover);
