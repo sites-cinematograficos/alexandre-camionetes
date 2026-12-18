@@ -1,0 +1,8 @@
+# Alexandre Camionetes
+
+> Loja de camionetes em Bagé, Rio Grande do Sul, Brasil.
+
+## Páginas
+
+- [Página inicial](https://alexandrecamionetes.com/): apresentação da loja e contatos.
+- [Estoque](https://alexandrecamionetes.com/estoque): veículos disponíveis para consulta.

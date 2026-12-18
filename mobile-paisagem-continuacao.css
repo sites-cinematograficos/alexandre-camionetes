@@ -4,7 +4,7 @@
     --emenda-hero: clamp(72px, 12svh, 116px);
     --altura-estrada: calc(min(100vw, 490px) * 1672 / 941 + var(--emenda-hero));
     --tamanho-estrada: max(100vw, calc(var(--altura-estrada) * 941 / 1672)) auto;
-    --imagem-estrada: url("_previa/estrada-diesel-mobile-v2.webp");
+    --imagem-estrada: url("_previa/estrada-mobile-v3.webp");
     --sombra-estrada: #2117072e;
   }
 

@@ -4,11 +4,11 @@
  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
  <title>Alexandre Camionetes · Bagé, RS</title>
  <meta name="description" content="Uma boa escolha começa com uma boa conversa. Conheça a Alexandre Camionetes, em Bagé, Rio Grande do Sul.">
- <meta name="theme-color" content="#040B13"><meta name="robots" content="noindex,nofollow">
+ <meta name="theme-color" content="#040B13"><link rel="canonical" href="https://alexandrecamionetes.com/">
  <link rel="icon" href="assets/logo.webp"><link rel="stylesheet" href="home.css?v=6">
  <script src="config.js?v=desktop-scroll-1" defer></script><script src="ram-mobile-runtime.js" defer></script><script src="ram-film-chapters.js" defer></script><script src="ram-cinema-scroll-revisao.js?v=mobile-capitulos-1" defer></script>
  <script src="app.js?v=5" defer></script><script src="_previa/home.js" defer></script>
-<link rel="stylesheet" href="editorial-v5.css?v=9"><link rel="stylesheet" href="ram-hero.css?v=2"><link rel="stylesheet" href="mobile-cinema.css?v=2"><link rel="stylesheet" href="mobile-campaign.css?v=2"><link rel="stylesheet" href="refino-entrega1.css?v=1"><link rel="stylesheet" href="hero-entrega2.css?v=2"><link rel="stylesheet" href="hero-mobile-native.css?v=3"><link rel="stylesheet" href="ram-campanha.css?v=3"><link rel="stylesheet" href="_previa/campanha.css"><script src="_previa/entregas.js" defer></script><link rel="stylesheet" href="revisao-cabecalho.css"><script src="revisao-cabecalho.js" defer></script><link rel="stylesheet" href="revisao-rolagem-loja.css"> <link rel="stylesheet" href="footer-cinematic.css?v=1">
+<link rel="stylesheet" href="editorial-v5.css?v=9"><link rel="stylesheet" href="ram-hero.css?v=2"><link rel="stylesheet" href="mobile-cinema.css?v=2"><link rel="stylesheet" href="mobile-campaign.css?v=2"><link rel="stylesheet" href="refino-entrega1.css?v=1"><link rel="stylesheet" href="hero-entrega2.css?v=2"><link rel="stylesheet" href="hero-mobile-native.css?v=3"><link rel="stylesheet" href="ram-campanha.css?v=3"><link rel="stylesheet" href="_previa/campanha.css?v=3"><script src="_previa/entregas.js" defer></script><link rel="stylesheet" href="revisao-cabecalho.css"><script src="revisao-cabecalho.js" defer></script><link rel="stylesheet" href="revisao-rolagem-loja.css"> <link rel="stylesheet" href="footer-cinematic.css?v=1">
 <link rel="stylesheet" href="tear-entregas.css?v=3" media="(min-width: 1025px)">
 <script type="module">
   const desktop = matchMedia('(min-width: 1025px) and (prefers-reduced-motion: no-preference)');
@@ -21,13 +21,20 @@
   loadTear();
 </script>
 <link rel="stylesheet" href="contato-editorial.css">
-<link rel="stylesheet" href="mobile-paisagem-continuacao.css?v=2" media="(max-width: 760px) and (orientation: portrait)">
+<link rel="stylesheet" href="mobile-paisagem-continuacao.css?v=3" media="(max-width: 760px) and (orientation: portrait)">
+<style>
+/* Reserve the chapter viewport before the deferred film controller starts. */
+@media (prefers-reduced-motion:no-preference) and (max-width:900px),
+       (prefers-reduced-motion:no-preference) and (max-width:1024px) and (max-height:600px) {
+  html:not(.cinema-ready) .cine.native-mobile { height:100vh; height:100dvh; min-height:0 }
+}
+</style>
 </head>
 <body class="home-v4 revisao-editorial">
  <a class="skip" href="#loja">Pular a abertura</a>
  <header class="site-header">
   <nav aria-label="Navegação principal"><a href="estoque.html">Estoque</a><a href="#loja">A loja</a><a href="#contato">Contato</a></nav>
-  <a class="brand" href="#inicio" aria-label="Alexandre Camionetes, início"><img class="brand-file" src="assets/logo-transparente.webp" width="430" height="228" alt="Alexandre Camionetes" decoding="async" fetchpriority="high"><span class="brand-type" hidden><strong>ALEXANDRE</strong><span>CAMIONETES</span></span></a>
+  <a class="brand" href="#inicio" aria-label="Alexandre Camionetes, início"><img class="brand-file" src="assets/logo-header.webp" width="430" height="228" alt="Alexandre Camionetes" decoding="async" fetchpriority="high"><span class="brand-type" hidden><strong>ALEXANDRE</strong><span>CAMIONETES</span></span></a>
  </header>
  <main>
   <section class="cine native-mobile" id="inicio" aria-labelledby="page-title">
@@ -75,11 +82,11 @@
             <path d="m13-4 6-4 6-.5" fill="none" stroke="#ffe091" stroke-width="1.3" stroke-linecap="round"/>
           </g>
         </svg>
-        <figure class="foto f17"><img src="entregas-fotos/otimizadas/entrega-17.jpg" data-tear-src="entregas-fotos/entrega 17.png" width="571" height="585" loading="lazy" decoding="async" fetchpriority="low" alt="Três pessoas junto à camionete escura, na fachada da loja"></figure>
-        <figure class="foto f20"><img src="entregas-fotos/otimizadas/entrega-20.jpg" data-tear-src="entregas-fotos/entrega 20.png" width="420" height="482" loading="lazy" decoding="async" fetchpriority="low" alt="Entrega das chaves diante de uma camionete prateada"></figure>
-        <figure class="foto f21"><img src="entregas-fotos/otimizadas/entrega-21.jpg" data-tear-src="entregas-fotos/entrega 21.png" width="420" height="516" loading="lazy" decoding="async" fetchpriority="low" alt="Grupo junto a uma camionete em área aberta"></figure>
-        <figure class="foto f22"><img src="entregas-fotos/otimizadas/entrega-22.jpg" data-tear-src="entregas-fotos/entrega 22.png" width="420" height="519" loading="lazy" decoding="async" fetchpriority="low" alt="Duas pessoas com as chaves de uma camionete escura"></figure>
-        <figure class="foto f23"><img src="entregas-fotos/otimizadas/entrega-23.jpg" data-tear-src="entregas-fotos/entrega 23.png" width="420" height="521" loading="lazy" decoding="async" fetchpriority="low" alt="Entrega de uma camionete branca em frente ao letreiro da loja"></figure>
+        <figure class="foto f17"><img src="entregas-fotos/otimizadas/entrega-17.jpg" srcset="entregas-fotos/otimizadas/entrega-17-360.webp 360w, entregas-fotos/otimizadas/entrega-17.jpg 571w" sizes="(max-width:760px) min(39vw, 192px), 571px" data-tear-src="entregas-fotos/entrega 17.png" width="571" height="585" loading="lazy" decoding="async" fetchpriority="low" alt="Três pessoas junto à camionete escura, na fachada da loja"></figure>
+        <figure class="foto f20"><img src="entregas-fotos/otimizadas/entrega-20.jpg" srcset="entregas-fotos/otimizadas/entrega-20-360.webp 360w, entregas-fotos/otimizadas/entrega-20.jpg 420w" sizes="(max-width:760px) min(34vw, 167px), 420px" data-tear-src="entregas-fotos/entrega 20.png" width="420" height="482" loading="lazy" decoding="async" fetchpriority="low" alt="Entrega das chaves diante de uma camionete prateada"></figure>
+        <figure class="foto f21"><img src="entregas-fotos/otimizadas/entrega-21.jpg" srcset="entregas-fotos/otimizadas/entrega-21-360.webp 360w, entregas-fotos/otimizadas/entrega-21.jpg 420w" sizes="(max-width:760px) min(33vw, 162px), 420px" data-tear-src="entregas-fotos/entrega 21.png" width="420" height="516" loading="lazy" decoding="async" fetchpriority="low" alt="Grupo junto a uma camionete em área aberta"></figure>
+        <figure class="foto f22"><img src="entregas-fotos/otimizadas/entrega-22.jpg" srcset="entregas-fotos/otimizadas/entrega-22-360.webp 360w, entregas-fotos/otimizadas/entrega-22.jpg 420w" sizes="(max-width:760px) min(36vw, 177px), 420px" data-tear-src="entregas-fotos/entrega 22.png" width="420" height="519" loading="lazy" decoding="async" fetchpriority="low" alt="Duas pessoas com as chaves de uma camionete escura"></figure>
+        <figure class="foto f23"><img src="entregas-fotos/otimizadas/entrega-23.jpg" srcset="entregas-fotos/otimizadas/entrega-23-360.webp 360w, entregas-fotos/otimizadas/entrega-23.jpg 420w" sizes="(max-width:760px) min(29vw, 143px), 420px" data-tear-src="entregas-fotos/entrega 23.png" width="420" height="521" loading="lazy" decoding="async" fetchpriority="low" alt="Entrega de uma camionete branca em frente ao letreiro da loja"></figure>
       </div>
     </div>
   </section>

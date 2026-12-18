@@ -38,7 +38,7 @@
     position:relative; isolation:isolate; padding:0;
     background:
       linear-gradient(155deg,#161a1055 0%,transparent 42%),
-      url("estrada-diesel-mobile-v2.webp") center top / 100% 100% no-repeat;
+      url("estrada-mobile-v3.webp") center top / 100% 100% no-repeat;
   }
   .campanha::before {
     content:""; position:absolute; inset:0 0 auto; height:13%; z-index:-1;
